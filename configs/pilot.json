@@ -1,0 +1,32 @@
+{
+  "study_stage": "SYNTHETIC_EXPLORATORY_NOT_EMPIRICAL",
+  "institution": {
+    "instructors": 300,
+    "budget_usd": 30000,
+    "mentor_hours_available": 350,
+    "curriculum_hours_available": 150
+  },
+  "simulation": {
+    "seed": 20261125,
+    "replicates": 250,
+    "diagnostic_noise_sd": 0.20,
+    "effect_uncertainty_sd": 0.35,
+    "groups": ["STEM_context", "Other_context"]
+  },
+  "costs": {
+    "diagnostic_per_instructor_usd": 12,
+    "reassessment_per_instructor_usd": 10,
+    "workshop_per_instructor_usd": 75,
+    "mentoring_per_instructor_usd": 220,
+    "curriculum_redesign_per_course_usd": 180
+  },
+  "hours": {
+    "mentoring_per_instructor": 4,
+    "curriculum_redesign_per_course": 3
+  },
+  "illustrative_effects": {
+    "workshop": 0.035,
+    "mentoring": 0.095,
+    "curriculum_redesign": 0.065
+  }
+}

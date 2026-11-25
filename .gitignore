@@ -1,0 +1,16 @@
+# Never publish identifiable UTN student or teacher records
+/data/raw/
+/data/private/
+/results/
+*.env
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.out
+*.err
+*.log
+*.zip
+.DS_Store
+# Curated non-identifying reports in reports/ are tracked
