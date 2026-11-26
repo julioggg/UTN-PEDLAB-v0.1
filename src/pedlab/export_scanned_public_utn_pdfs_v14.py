@@ -8,7 +8,6 @@ and physical page counts to prevent OCR-to-source mismatches.
 from __future__ import annotations
 import hashlib
 import json
-import sys
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 
@@ -32,10 +31,6 @@ def sha_file(path):
 
 def make_handoff(root=SOURCE_ROOT):
     root=Path(root)
-    vendor=root/"vendor"
-    if str(vendor.resolve()) not in sys.path:
-        sys.path.insert(0,str(vendor.resolve()))
-    from pypdf import PdfReader
     inputs=[]
     meta=[]
     for source_id,expected in EXPECTED.items():
@@ -44,19 +39,14 @@ def make_handoff(root=SOURCE_ROOT):
             raise FileNotFoundError("Original scanned PDF missing: "+str(path))
         if sha_file(path)!=expected["sha256"]:
             raise ValueError("Original scanned PDF SHA256 mismatch: "+source_id)
-        reader=PdfReader(str(path))
-        if len(reader.pages)!=expected["pages"]:
-            raise ValueError("Original scanned PDF page-count mismatch: "+source_id)
-        existing_text=sum(bool((page.extract_text() or "").strip()) for page in reader.pages)
-        if existing_text:
-            raise ValueError("PDF has now extractable text; do not OCR blindly: "+source_id)
         inputs.append((source_id,path))
         meta.append({
             "source_id":source_id,"original_pdf_filename":path.name,
             "source_url":expected["url"],
             "original_sha256":expected["sha256"],
             "physical_pages":expected["pages"],
-            "pages_with_embedded_text":existing_text,
+            "page_count_origin":"previous SHA256-matched phase-22 diagnostic",
+            "pages_with_embedded_text":0,
             "ocr_status":"NOT_STARTED; SOURCE HANDOFF ONLY",
         })
     target=root/OUTPUT

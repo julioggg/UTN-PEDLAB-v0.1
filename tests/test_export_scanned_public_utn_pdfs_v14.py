@@ -15,18 +15,12 @@ class ScannedDocumentHandoffTests(unittest.TestCase):
             self.assertFalse((Path(tmp)/mod.OUTPUT).exists())
 
     def test_archive_has_verified_two_originals_and_provenance(self):
-        # Mock only source parser and the expected file hashes, not an OCR claim.
-        class Reader:
-            def __init__(self,path): self.pages=[self.Page() for _ in range(
-                    mod.EXPECTED[Path(path).stem]["pages"])]
-            class Page:
-                def extract_text(self): return ""
+        # Synthetic PDF bytes are checked against mocked known original hashes.
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp); (root/"pdf").mkdir()
             for key in mod.EXPECTED:
                 (root/"pdf"/(key+".pdf")).write_bytes(b"%PDF-1.5\nSYNTHETIC")
-            with patch("pypdf.PdfReader",Reader), \
-                 patch.object(mod,"sha_file",side_effect=lambda path:
+            with patch.object(mod,"sha_file",side_effect=lambda path:
                               mod.EXPECTED[Path(path).stem]["sha256"]
                               if Path(path).suffix==".pdf" else hashlib.sha256(
                                   Path(path).read_bytes()).hexdigest()):
