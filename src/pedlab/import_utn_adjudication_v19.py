@@ -250,7 +250,7 @@ def summarize(rows,master,archive_hash):
             "This case-weighted sample includes top-5 engine retrievals plus controls; not a census or random sample of UTN documentation.",
             "Case counts are NOT counts of distinct institutional activities, indicators or independent observations.",
             "Reviewer-sidecar visual verification is recorded, not independently repeated by this importer.",
-            "2004/2025 reports cannot prove implementation of the September 2026 education model.",
+            "2024/2025 reports cannot prove implementation of the September 2026 education model.",
             "No independent causal learning-effect estimates or measured teaching competencies."
         ],
         "privacy":{"source_excerpts_published":False,"case_ids_published":False,

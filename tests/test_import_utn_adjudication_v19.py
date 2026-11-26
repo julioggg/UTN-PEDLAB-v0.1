@@ -96,7 +96,7 @@ class UTNAdjudicationImportTests(unittest.TestCase):
         w=csv.DictWriter(data,fieldnames=list(m.FIELDS))
         w.writeheader();w.writerows(rows)
         with self.assertRaises(ValueError):
-            m.read_rows(data.getvalue().encode("utf8-sig"))
+            m.read_rows(data.getvalue().encode("utf-8-sig"))
 
     def test_cohen_kappa_handles_identical_reviewers(self):
         observed,kappa=m.cohen_kappa(records())
