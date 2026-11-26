@@ -56,8 +56,10 @@ class Phase36PublicationFigureTests(unittest.TestCase):
         budget = mod.chart_budget(self.data)
         contrasts = mod.chart_contrasts(self.data)
         self.assertNotIn("…", grades)
-        self.assertIn("y seguimiento", grades)
-        self.assertIn("e inteligencia artificial", grades)
+        self.assertNotIn("Evaluacion de docencia", grades)
+        self.assertIn("Faculty development", grades)
+        self.assertIn("and follow-up", grades)
+        self.assertIn("Digital skills and AI", grades)
         # Very small grade counts and simulated winner segments are explicit.
         self.assertIn(">1</text>", grades)
         self.assertIn(">2</text>", grades)
