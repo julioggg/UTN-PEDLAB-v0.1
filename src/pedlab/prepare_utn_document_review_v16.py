@@ -414,6 +414,11 @@ def public_aggregate(master,matches,controls,source_hash,registry_hash,packages)
         "retrieved_only_lexical":lexical_only,
         "retrieved_only_e5":e5_only,
         "overlap_fraction_of_each_top5_list":round(overlap/90,6),
+        "overlap_by_priority_and_evidence_role":{
+            p:{role:matches.get((p,role),0) for role in ROLE_CODE}
+            for p in sorted({m["priority_id"] for m in master})},
+        "records_referencing_unverified_ocr":sum(
+            m["source_is_OCR"]=="yes_unverified" for m in master),
         "sampling_controls_per_priority_role_requested":CONTROLS_PER_STRATUM,
         "control_sample_size":sum(controls.values()),
         "total_cases_each_independent_reviewer":total_review,
