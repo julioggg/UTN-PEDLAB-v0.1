@@ -79,3 +79,31 @@ Si los informes son correctos, publicar SOLO reportes:
 Hay 381 candidatos bibliográficos sin cribado independiente ni tamaños
 de efecto verificados. Los embeddings y la optimización son etapas
 computacionales, no validación real de intervenciones en UTN.
+
+## Corrección v0.4.1: fallo pip en CUDA-only index
+
+La primera instalación real en SLURM 38084 descargó parte de Torch
+2.5.1+cu121 y varias bibliotecas NVIDIA, pero pip 26.1.1 rechazó
+algunos metadatos del espejo del índice de PyTorch (Jinja2 y
+`typing-extensions`) y, al intentar construir una distribución fuente,
+no encontró `flit_core` en ese índice CUDA. El entorno virtual
+quedó creado pero sin torch y sin numpy.
+
+Se actualizó `hpc/12_prepare_gpu_env.sh` para instalar primero
+las dependencias Python comunes desde PyPI, solicitar después de forma
+explícita el wheel `torch==2.5.1+cu121` mediante ambos índices
+y finalmente instalar SentenceTransformers desde PyPI. Se evitan
+paquetes fuente con `--only-binary=:all:` y se comprueba la
+consistencia con `pip check`.
+
+Si la cuota personal lo permite, reutiliza el mismo venv:
+
+    cd "$HOME/UTN-PEDLAB-v0.1"
+    git pull --ff-only
+    bash -n hpc/12_prepare_gpu_env.sh
+    bash hpc/12_prepare_gpu_env.sh install
+
+No borrar la carpeta del entorno incompleto ni usar sudo. Las descargas
+parciales de la instalación anterior pueden requerir repetición porque
+se utilizó `--no-cache-dir`. Si el proceso falla, copiar desde
+la PRIMERA línea `ERROR` de pip, no ejecutar aún el script E5.
