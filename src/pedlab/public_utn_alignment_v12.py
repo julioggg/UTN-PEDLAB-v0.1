@@ -410,7 +410,7 @@ def main():
         scores,model_meta=model_scores(queries,passages,batch=args.batch)
     queue=make_queue(cfg,pieces,scores,args.stage,k=args.k)
     stats=json.loads((ROOT/"extraction.json").read_text(encoding="utf-8"))["source_stats"]
-    report=report_aggregates(cfg,pieces,stats,queue,args.stage,model_meta)
+    report=report_aggregates(cfg,pieces,stats,queue,args.stage,model_meta,root=ROOT,report=REPORT)
     print("SUCCESS: candidate documentary links (not verified):",len(queue))
     print("PUBLIC AGGREGATES:",REPORT/("audit_"+args.stage+".json"))
     print("PRIVATE HUMAN REVIEW QUEUE:",ROOT/("link_candidates_"+args.stage+".csv"))
