@@ -183,6 +183,8 @@ def surrogate(rows, target, workers, seed):
     )
     model.fit(X[train],y[train])
     pred=model.predict(X[test])
+    # Avoid nested parallelism when permutation_importance runs concurrent jobs.
+    model.set_params(n_jobs=1)
     perm=permutation_importance(
         model,X[test],y[test],n_repeats=5,
         random_state=seed,n_jobs=cores,scoring="r2",
