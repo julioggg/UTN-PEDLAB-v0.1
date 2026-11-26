@@ -51,6 +51,21 @@ class Phase36PublicationFigureTests(unittest.TestCase):
             self.assertIn("not", svg.lower())
             self.assertNotRegex(svg, r"UTN-[0-9a-f]{18}")
 
+    def test_editorial_labels_do_not_hide_small_counts(self):
+        grades = mod.chart_grade_domains(self.data)
+        budget = mod.chart_budget(self.data)
+        contrasts = mod.chart_contrasts(self.data)
+        self.assertNotIn("…", grades)
+        self.assertIn("y seguimiento", grades)
+        self.assertIn("e inteligencia artificial", grades)
+        # Very small grade counts and simulated winner segments are explicit.
+        self.assertIn(">1</text>", grades)
+        self.assertIn(">2</text>", grades)
+        self.assertIn(">2</text>", budget)
+        self.assertIn(">3</text>", budget)
+        self.assertIn("zero benefit-only wins", budget)
+        self.assertNotIn("+0.00", contrasts)
+
     def test_public_output_contract_and_nonoverwrite(self):
         with tempfile.TemporaryDirectory() as tmp:
             output = Path(tmp) / "publication"
