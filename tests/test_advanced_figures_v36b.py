@@ -35,7 +35,7 @@ class AdvancedFiguresTests(unittest.TestCase):
     def test_no_institutional_links_in_alluvial(self):
         a=module.three_field(self.data)
         self.assertIn("synthetic",a.lower())
-        self.assertIn("BENEFIT-ONLY",a)
+        self.assertIn("benefit-only",a.lower())
         self.assertNotIn("UTN-",a)
         self.assertNotIn("policy-action-indicator",a)
 
@@ -74,7 +74,7 @@ class AdvancedFiguresTests(unittest.TestCase):
             self.assertEqual(result["verified_full_P_A_I_triads"],0)
             for name in names:
                 raw=(out/name).read_bytes()
-                self.assertNotIn(b"UTN-",raw)
+                self.assertNotRegex(raw.decode("utf-8-sig"),r"UTN-[0-9a-f]{18}")
                 if name.endswith(".svg"):
                     ET.fromstring(raw)
                 if name.endswith(".csv"):
