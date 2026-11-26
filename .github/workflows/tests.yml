@@ -16,3 +16,8 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Exercise eight-figure CEDIA packaging workflow
         run: bash hpc/36c_regenerate_and_package_eight_figures.sh
+      - name: Verify repeat packaging keeps the previous delivered ZIP
+        run: |
+          bash hpc/36c_regenerate_and_package_eight_figures.sh
+          test -f "$HOME/PEDLAB_PARA_DESCARGAR_FASE36/UTN_PEDLAB_FASE36_OCHO_FIGURAS_EDITABLES.zip"
+          find results/phase36_visual_review_backups_private -name 'UTN_PEDLAB_FASE36_OCHO_FIGURAS_EDITABLES_previous_*.zip' | grep -q .
