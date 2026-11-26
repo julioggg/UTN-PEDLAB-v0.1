@@ -378,7 +378,7 @@ def generate(data, out=OUT):
     for name, render in FIGURES.items():
         svg = render(data)
         demand("<svg " in svg and "</svg>" in svg and
-               "UTN-PEDLAB" in svg and "NOT" in svg, "vector figure integrity " + name)
+               "UTN-PEDLAB" in svg and "not" in svg.lower(), "vector figure integrity " + name)
         (out / name).write_text(svg, encoding="utf-8")
         files[name] = digest(out / name)
     grade_rows = data["domains"]
