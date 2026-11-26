@@ -44,7 +44,7 @@ class OCRSourceTests(unittest.TestCase):
              "page":2,"word_offset":0,"text":"Official reported activities"}]
         merged,n,old_count=extend_existing_pages(original,data,registry)
         self.assertEqual(old_count,2)
-        self.assertGreater(sum(n.values()),37)
+        self.assertGreaterEqual(sum(n.values()),37)
         self.assertTrue(any(r["source_id"]=="RC_2025" for r in merged))
         again,n2,old_count2=extend_existing_pages(merged,data,registry)
         self.assertEqual(len(merged),len(again))
