@@ -1,0 +1,55 @@
+{
+  "warning": "UNSCREENED BIBLIOGRAPHIC DISCOVERY: NOT A SYSTEMATIC REVIEW, NO EFFECT ESTIMATES",
+  "source": "OpenAlex works API",
+  "retrieved_utc": "2026-11-26T01:07:23.665673+00:00",
+  "queries": [
+    "\"faculty development\" \"higher education\"",
+    "\"university teaching\" \"professional development\"",
+    "\"pedagogical competence\" \"higher education\"",
+    "\"learning analytics\" \"faculty development\""
+  ],
+  "search_start_date": "2016-01-01",
+  "search_end_date": "2026-11-25",
+  "retrieved_before_deduplication": 100,
+  "unique_records": 100,
+  "deduplicated_overlap_count": 0,
+  "with_doi_count": 85,
+  "with_abstract_index_count": 84,
+  "oa_flag_count": 61,
+  "years": {
+    "2016": 8,
+    "2017": 7,
+    "2018": 6,
+    "2019": 13,
+    "2020": 8,
+    "2021": 7,
+    "2022": 6,
+    "2023": 7,
+    "2024": 7,
+    "2025": 14,
+    "2026": 17
+  },
+  "types": {
+    "article": 64,
+    "book": 4,
+    "book-chapter": 10,
+    "conference-paper": 8,
+    "dissertation": 1,
+    "other": 1,
+    "peer-review": 5,
+    "preprint": 1,
+    "reference-entry": 1,
+    "review": 5
+  },
+  "matched_queries_after_deduplication": {
+    "\"faculty development\" \"higher education\"": 25,
+    "\"learning analytics\" \"faculty development\"": 25,
+    "\"pedagogical competence\" \"higher education\"": 25,
+    "\"university teaching\" \"professional development\"": 25
+  },
+  "source_sha256": "3b70fa516c8c5873925f083951cc82670d0e74760567ed9b494cd54a5505fe3d",
+  "source_git_commit": "fbbf189a2fcb2fbbc235e6b41df4d2097df88cb6",
+  "slurm_job_id": "38070",
+  "screened_studies": 0,
+  "extracted_effect_sizes": 0
+}
