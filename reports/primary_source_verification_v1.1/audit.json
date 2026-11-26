@@ -1,0 +1,42 @@
+{
+  "status": "23 SOURCE PDFS AUDITED AND SHA256 VERIFIED; ZERO CAUSAL EFFECTS CERTIFIED",
+  "input_private_zip_sha256": "4be451867c6674c4325706023f9e04632f6402c8a04f3673e618b7ab26bcc59f",
+  "baseline_v0.9_sha256": "a742f316dae509225c7f97a44d7f26763fdfb8ed832c248eb6a0f28f0d4097d7",
+  "n_target_impact_candidates": 28,
+  "n_fulltext_or_document_pdf": 23,
+  "n_candidates_missing_pdf": 5,
+  "n_executive_summaries_not_complete_studies": 1,
+  "n_doi_conflicts_between_bibliographic_metadata_and_source_pdf": 2,
+  "n_descriptive_outcome_rows": 16,
+  "n_methodological_alerts": 27,
+  "study_design_class_counts": {
+    "TRANSVERSAL_COMPARATIVO": 1,
+    "CUALITATIVO": 7,
+    "PRE_POST_NO_CONTROL": 5,
+    "PRE_POST_AUTOINFORME": 1,
+    "DESCRIPTIVO_POST": 4,
+    "DESCRIPTIVO_INSTITUCIONAL": 1,
+    "ANTES_DESPUES_OBSERVACIONAL": 1,
+    "RESUMEN_EJECUTIVO": 1,
+    "DOS_GRUPOS_DESCRIPTIVOS": 1,
+    "MODELO_O_MARCO": 1
+  },
+  "n_qualified_causal_policy_coefficients": 0,
+  "n_formal_risk_of_bias_evaluations": 0,
+  "private_source_fulltext_exported_to_public": false,
+  "private_titles_doi_ids_or_results_exported_to_public": false,
+  "limitations": [
+    "PDF title matching and DOI front-matter audit are preliminary; two DOI identities conflict and require editorial reconciliation",
+    "The PDFs were submitted by the user; five selected candidates lack PDFs",
+    "Full-text summaries and statistical extracts do not establish causal identification",
+    "Sixteen rows include heterogeneous post-activity opinions and descriptive changes, not sixteen effect sizes",
+    "No independent full risk-of-bias instrument has been completed",
+    "The 381-work OpenAlex discovery was exploratory, not an exhaustive PRISMA review"
+  ],
+  "next_actions": [
+    "Retrieve and check the five missing candidate publications",
+    "Resolve source DOI discrepancies and preprint/version status",
+    "Use source designs to select a RoB/ROBINS-I or suitable quality instrument",
+    "Keep effect-size calibration hypothetical until independently qualified evidence is available"
+  ]
+}
