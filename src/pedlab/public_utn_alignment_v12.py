@@ -36,7 +36,7 @@ MODEL_REVISION="d128750597153bb5987e10b1c3493a34e5a4502a"
 STOP=set(("el la los las de del y o a en un una unos unas para por con que se su sus como al "
           "es esta este estos estas sobre entre desde hasta en mediante de su mediante mas "
           "in la educacion universidad tecnica norte institucion institucional").split())
-ROLE_TO_DOCROLE={"action":"reported_action","indicator":"observed_indicator"}
+ROLE_TO_DOCROLE={"priority":"priority","action":"reported_action","indicator":"observed_indicator"}
 
 def sha(raw):
     return hashlib.sha256(raw).hexdigest()
@@ -214,7 +214,7 @@ def extract(registry=REGISTRY,root=ROOT):
         print("EXTRACT SOURCE:",x["id"],"state:",x["state"],
               "pages:",x["pages"],"chunks:",x["chunks"],
               "error:",x.get("error",""),flush=True)
-    print("Extracted",len(pieces),"page-aware chunks from",sum(x["state"]=="ok" for x in stats),"documents")
+    print("Extracted",len(pieces),"page-aware chunks from",sum(x["state"] in ("ok","ok_ocr_unverified") for x in stats),"documents")
     if not pieces:
         raise RuntimeError(
             "All documents failed extraction. PDFs are retained. "
@@ -305,6 +305,8 @@ def make_queue(cfg,pieces,scores,engine,k=5):
             for j,part in enumerate(pieces):
                 if role not in part["roles"]:
                     continue
+                if kind=="priority" and part["year"] < p["adopted_year"]:
+                    continue
                 score=float(scores[index][j])
                 if not math.isfinite(score) or (engine=="lexical" and score<=0):
                     continue
@@ -345,6 +347,7 @@ def report_aggregates(cfg, pieces, stats, queue, engine, model_meta=None,root=RO
         "sources_with_extractable_text":sum(x["state"]=="ok" for x in stats),
         "source_statuses":{x["id"]:x["state"] for x in stats},
         "pages_or_chunks_extracted":len(pieces),
+        "sources_with_unverified_ocr":sum(x["state"]=="ok_ocr_unverified" for x in stats),
         "priority_domains":len(cfg["priorities"]),
         "candidate_pairs":len(queue),
         "candidate_pairs_by_role":dict(roles),
