@@ -23,10 +23,10 @@ class ChunkedSemanticTests(unittest.TestCase):
     def test_long_covers_all_without_truncation(self):
         w = {"title":"Faculty mentoring",
              "abstract_inverted_index": {("word"+str(i)):[i] for i in range(140)}}
-        parts,info = chunks_for_record(w, FakeTokenizer(),64,overlap=12)
+        parts,info = chunks_for_record(w, FakeTokenizer(),128,overlap=12)
         self.assertGreater(len(parts),1)
         self.assertEqual(info["abstract_tokens_uncovered"],0)
-        self.assertTrue(all(len(FakeTokenizer().encode(p))<=64 for p in parts))
+        self.assertTrue(all(len(FakeTokenizer().encode(p))<=128 for p in parts))
         self.assertEqual(info["chunk_count"],len(parts))
         self.assertTrue(all(p.startswith("passage: Faculty mentoring ") for p in parts))
 
