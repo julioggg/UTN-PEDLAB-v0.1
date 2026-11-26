@@ -1,0 +1,32 @@
+{
+  "status": "UNSCREENED bibliographic records; no human eligibility decisions",
+  "input_checksums_verified": true,
+  "sources": {
+    "initial": {
+      "rows": 100,
+      "sha256": "f815412a33ab2ccb56e3a66f9e8dd1856b1b1bc980188bb2eb82b08eeb85ea07"
+    },
+    "targeted": {
+      "rows": 297,
+      "sha256": "8078dd3a15d933da1108617d509b043486c95a17356fd135e8adc6bca31aa12c"
+    }
+  },
+  "shared_openalex_ids": 16,
+  "unique_openalex_ids": 381,
+  "possible_title_version_groups": 13,
+  "confirmed_duplicate_publications": 0,
+  "studies_screened": 0,
+  "effect_sizes_extracted": 0,
+  "sha256_outputs": {
+    "master_queue.csv": "4445fcbe3aebc90e314c935484c13e193096090a100ec3cf9544f708dd7b364b",
+    "possible_title_versions.csv": "352350aff6a4bd58913d096a554b8c0d752cebed38e3302b18952cac74642336",
+    "reviewer_A_blank.csv": "d1219c6e78cc3359fecd8527302d9c5ef88cb0584bccb5a45df0fde1fedcb780",
+    "reviewer_B_blank.csv": "d1219c6e78cc3359fecd8527302d9c5ef88cb0584bccb5a45df0fde1fedcb780"
+  },
+  "limitations": [
+    "Automatic title matching only flags possible publication versions",
+    "Peer-review and other nonstudy labels are only metadata flags",
+    "Two reviewer forms are blank; screening must be independently performed",
+    "This is exploratory discovery, not a completed systematic review"
+  ]
+}
