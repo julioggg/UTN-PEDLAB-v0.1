@@ -1,0 +1,67 @@
+{
+  "warning": "SYNTHETIC POLICY SCENARIO ANALYSIS ONLY, NO REAL-WORLD EFFECT ESTIMATES",
+  "scenario_count": 1024,
+  "win_count_benefit_only": {
+    "P2_targeted_mentoring": 159,
+    "P1_general_workshop": 235,
+    "P3_integrated_lab": 295,
+    "P4_reassessed_lab": 335
+  },
+  "paired_contrasts": {
+    "P3_minus_P1_paired": {
+      "mean": 0.007126088738317285,
+      "median": 0.006365581038910405,
+      "p025": -0.009399458609560528,
+      "p975": 0.027248438940360397,
+      "share_positive": 0.7666015625
+    },
+    "P3_minus_P4_paired": {
+      "mean": 0.0006571580691078805,
+      "median": 0.0007260124433348721,
+      "p025": -0.0015846275336703164,
+      "p975": 0.0033105067556226226,
+      "share_positive": 0.5927734375
+    }
+  },
+  "scientific_limits": [
+    "Pareto applies only to five given heuristic policies, NOT a global optimum",
+    "Cost effects and benefit coefficients are hypothetical",
+    "Budget sensitivity is observed within synthetic Latin hypercube scenarios",
+    "P0 is always cheapest and has zero coverage gap by construction",
+    "Ranking by benefit alone cannot support a policy decision",
+    "Single Latin hypercube design, not empirical uncertainty or confidence intervals"
+  ],
+  "source_sha256": "0216ae0586aa0450e23cf163603a8e8802c165bc2427bba7d6e56e9c3c7279a1",
+  "simulator_source_commit": "760887537d8cd12e76f832e93af919b9fc9589c1",
+  "original_slurm_job_id": "38070",
+  "surrogate_models": [
+    {
+      "target": "P3_minus_P1_paired",
+      "status": "completed",
+      "test_r2": 0.8838803363891591,
+      "test_mae": 0.0027226788196558923,
+      "train_size": 768,
+      "holdout_size": 256,
+      "n_estimators": 400,
+      "num_trees_threads": 8,
+      "interpretation": "Out-of-sample predictions of synthetic model behavior; not causal feature importance"
+    },
+    {
+      "target": "P3_minus_P4_paired",
+      "status": "completed",
+      "test_r2": 0.8357142496476382,
+      "test_mae": 0.000420597712267328,
+      "train_size": 768,
+      "holdout_size": 256,
+      "n_estimators": 400,
+      "num_trees_threads": 8,
+      "interpretation": "Out-of-sample predictions of synthetic model behavior; not causal feature importance"
+    }
+  ],
+  "report_hashes": {
+    "budget_wins.csv": "f1aebd9c4566a4c8360819f3fc473f76ff55a4b563c1e8fa734387c092a231d9",
+    "input_correlations.csv": "88e39f3cc0d7921d901525ef6bcf984e3af811dc6b4254a9d310bd56159e43e5",
+    "pareto_policy_counts.csv": "b6d8682b57815df5deedb3316e2d4fba09f966091b6db01eb3aa3240dd60bd34",
+    "surrogate_importance.csv": "329f92dacdaf2735c89d4550cabe88f6a0b0f16652073cc5013aa785939b1669"
+  }
+}

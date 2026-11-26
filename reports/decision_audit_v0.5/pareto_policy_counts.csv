@@ -1,0 +1,6 @@
+policy,n_nondominated,share_nondominated
+P0_status_quo,1024,1.0
+P1_general_workshop,1024,1.0
+P2_targeted_mentoring,904,0.8828125
+P3_integrated_lab,870,0.849609375
+P4_reassessed_lab,686,0.669921875
