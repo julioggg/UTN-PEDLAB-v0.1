@@ -50,6 +50,10 @@ class AdvancedFiguresTests(unittest.TestCase):
         svg=module.bubble_landscape(self.data)
         self.assertEqual(svg.count('fill-opacity="0.14"'),4096)
         self.assertIn("ASSUMED, NOT OBSERVED",svg)
+        self.assertIn("Coverage key",svg)
+        self.assertIn("2.5× enlarged",svg)
+        for percentage in ("25%","50%","100%"):
+            self.assertIn(percentage,svg)
 
     def test_heatmap_199_cases_and_bibliography_sampling_caution(self):
         self.assertEqual(sum(r["total"] for r in self.data["domains"]),199)
