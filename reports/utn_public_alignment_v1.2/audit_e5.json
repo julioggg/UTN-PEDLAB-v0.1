@@ -1,0 +1,60 @@
+{
+  "status": "AUTOMATED CANDIDATE RETRIEVAL ONLY; 0 VERIFIED POLICY-ACTION-INDICATOR LINKS",
+  "cutoff_date": "2026-11-26",
+  "engine": "e5",
+  "source_registry_sha256": "9df436a3cbc87c2adca2413e958d4f4d696ebd9974999dc3d199ca16708dfd05",
+  "sources_registered": 7,
+  "sources_with_extractable_text": 7,
+  "sources_with_native_text_extraction": 5,
+  "sources_with_machine_readable_passages": 7,
+  "source_statuses": {
+    "PEDI_2025_2029": "ok",
+    "MODELO_2026": "ok_ocr_unverified",
+    "RC_2025": "ok",
+    "FORM_RC_2025": "ok",
+    "RC_2024": "ok",
+    "MODELO_2020": "ok",
+    "INSTRUCTIVO_2024": "ok_ocr_unverified"
+  },
+  "pages_or_chunks_extracted": 1039,
+  "sources_with_unverified_ocr": 2,
+  "priority_domains": 6,
+  "candidate_pairs": 90,
+  "candidate_pairs_by_role": {
+    "priority": 30,
+    "action": 30,
+    "indicator": 30
+  },
+  "candidate_pairs_by_priority": {
+    "P01": 15,
+    "P02": 15,
+    "P03": 15,
+    "P04": 15,
+    "P05": 15,
+    "P06": 15
+  },
+  "candidate_pairs_marked_pre_adoption": 30,
+  "verified_pairs": 0,
+  "verified_implementation_events": 0,
+  "measured_classroom_quality_effects": 0,
+  "privacy": {
+    "pdfs_or_page_text_published": false,
+    "unvalidated_row_level_candidate_links_published": false,
+    "individual_staff_or_student_records_used": false
+  },
+  "model": {
+    "model": "intfloat/multilingual-e5-base",
+    "requested_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "loaded_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "num_token_safe_windows": 1039,
+    "gpu": "NVIDIA A100-SXM4-40GB MIG 2g.10gb"
+  },
+  "cautions": [
+    "2026 educational model adopted 21 September 2026; 2024-25 actions cannot demonstrate its implementation",
+    "Textual similarity is thematic retrieval only; no manual validation or demonstrated intervention",
+    "Public activity volumes and teaching digital footprints are not teacher competence outcomes",
+    "A document missing from the corpus cannot establish institutional absence of an action",
+    "No causal program coefficient can be inferred from this corpus"
+  ],
+  "next_step": "Two independent reviewers should verify source PDF pages, classify each link and adjudicate before figures/manuscript claims"
+}

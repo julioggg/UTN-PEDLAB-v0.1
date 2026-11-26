@@ -1,0 +1,28 @@
+{
+  "status": "37 PAGES OF UNVERIFIED OCR ADDED TO PREEXISTING FIVE-DOCUMENT BASELINE",
+  "ocr_sidecar_zip_sha256": "6a3fe2afdce443baa0480a3c8623d6bda4bccf56218e8a65b17b5355c327d37c",
+  "n_source_pdfs": 7,
+  "sources_with_extracted_or_ocr_text": 7,
+  "sources_with_unverified_ocr": 2,
+  "source_pages_recognized": {
+    "MODELO_2026": 22,
+    "INSTRUCTIVO_2024": 15
+  },
+  "original_non_ocr_chunks": 910,
+  "ocr_chunks_added": 129,
+  "total_chunks_after_import": 1039,
+  "merged_pages_jsonl_sha256": "ffaec525f0b9648c346a2a63fbdf4d463bd49210a49a58c58dfbdaa43be889c7",
+  "manually_validated_ocr_pages": 0,
+  "manually_validated_documentary_links": 0,
+  "publication_safeguards": {
+    "pdf_fulltext_exported": false,
+    "ocr_page_text_exported": false,
+    "source_page_candidates_exported": false
+  },
+  "notes": [
+    "An OCR page is an unverified transcription, not authoritative text",
+    "Priority/policy source presence is not evidence of policy enactment",
+    "Existing five-source corpus retained; two scanned documents now available for prospective retrieval",
+    "Any scientific quotation, date, figure or negation must be checked in the scanned source first"
+  ]
+}
