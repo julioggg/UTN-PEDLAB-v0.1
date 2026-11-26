@@ -100,6 +100,18 @@ class Phase35PublicEvidenceTests(unittest.TestCase):
             self.assertNotIn(b"\r", data)
             self.assertTrue(data.endswith(b"\n"))
 
+    def test_negative_synthetic_contrasts_remain_numeric_in_csv(self):
+        rows, winners, contrasts, _ = mod.rows_and_summary(
+            self.audits, self.hashes)
+        data = mod.csv_bytes(contrasts, list(contrasts[0])).decode("utf-8-sig")
+        self.assertIn("-0.009399458609560528", data)
+        self.assertNotIn("'-0.009399458609560528", data)
+        self.assertNotIn("'-0.0015846275336703164", data)
+        formula = mod.csv_bytes([{"formula": "=HYPERLINK(\"http://example.org\")"},
+                                 {"formula": "-2.75"}], ["formula"]).decode("utf-8-sig")
+        self.assertIn("'=HYPERLINK", formula)
+        self.assertIn("\n-2.75\n", formula)
+
     def test_read_only_inputs_are_not_rewritten(self):
         before = {
             path: (Path(path).stat().st_mtime_ns, Path(path).read_bytes())
