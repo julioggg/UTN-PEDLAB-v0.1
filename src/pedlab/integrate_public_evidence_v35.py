@@ -307,7 +307,7 @@ def rows_and_summary(a, hashes):
 
 def csv_bytes(rows, fields):
     buffer = io.StringIO(newline="")
-    writer = csv.DictWriter(buffer, fieldnames=fields, extrasaction="raise")
+    writer = csv.DictWriter(buffer, fieldnames=fields, extrasaction="raise", lineterminator="\n")
     writer.writeheader()
     for row in rows:
         safe = {}
