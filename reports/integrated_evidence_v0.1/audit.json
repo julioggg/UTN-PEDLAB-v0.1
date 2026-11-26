@@ -1,0 +1,58 @@
+{
+  "status": "CROSS-SOURCE PUBLIC AGGREGATE CHECKS PASSED; NONCAUSAL SYNTHESIS ONLY",
+  "source_audit_sha256": {
+    "reports/utn_document_validation_v1.6/audit.json": "3e9a35ffd670c8782e55ddf8431da6a961d2fab004d179a47935e94142168374",
+    "reports/utn_public_alignment_v1.2/audit_e5.json": "1f083e13ab768e0405b2a8ae2dfa3fa0609b64a428fa1e1e51714f53c37d5010",
+    "reports/utn_document_validation_v2.1/audit.json": "31ee037dacc21be329265b4f268d5dc0b774923dd999b98a13598cf724fb69cd",
+    "reports/utn_entity_reconciliation_v2.2/audit.json": "98deb438777e0dc2cae3da9169009aa07526b1e82b69921fe56d2bdfe4d13340",
+    "reports/human_validation_v0.7/audit.json": "851bc3b4d3eeaba15e177cc403d997d1a09e8cfe02e2004441a0aa1ef35da8d1",
+    "reports/evidence_extraction_import_v0.9/audit.json": "2e510bdc4ebcc0a176620ecd3eb88a40448cce8ee56cd0f28fd2a6f34969adb4",
+    "reports/primary_source_verification_v1.1/audit.json": "2bb3f5099d04df39316d32a1de66771c231a3492aeb3792d777b288ef454cd5a",
+    "reports/hpc_robustness_v0.4/audit.json": "133144870a2ea9d91816c47ccc4eeb48667bf70b9c4e19d351fba7f08c50faf2",
+    "reports/decision_audit_v0.5/audit.json": "5e7d38a3353e0fdec7a5987a2f09c191db8a3bf373405e65e846373290d7ec72",
+    "reports/synthetic_pilot_v0.1/audit.json": "e92589fccab9fbf29e37a89f26475a17e9c0554a0bb44f19c20a2e75adbd756f"
+  },
+  "public_sources_only": true,
+  "evidence_layers": {
+    "public_UTN_seed_PDFs": 7,
+    "adjudicated_documentary_cases": 199,
+    "direct_documentary_cases": 39,
+    "distinct_entities_within_selected_A_cases": 31,
+    "verified_complete_triads_among_six_proposals": 0,
+    "exploratory_bibliographic_records": 381,
+    "human_screened_bibliographic_sample": 150,
+    "impact_candidates": 28,
+    "audited_primary_documents": 23,
+    "qualified_causal_coefficients": 0,
+    "synthetic_scenarios": 1024,
+    "synthetic_policy_evaluations": 163840
+  },
+  "methodological_gates": {
+    "documentary_case_results_reportable_with_sample_qualification": true,
+    "deduplicated_entity_counts_reportable_with_selected_subset_qualification": true,
+    "P_A_I_chain_verified": false,
+    "teacher_or_student_empirical_outcomes_present": false,
+    "simulation_effects_empirically_calibrated": false,
+    "full_literature_risk_of_bias_review_completed": false,
+    "systematic_review_PRISMA_claim_allowed": false,
+    "institutional_absence_claim_allowed": false,
+    "university_wide_recall_estimable_from_top_k_sample": false
+  },
+  "limitations": [
+    "Separate documentary, bibliographic and synthetic populations; never pool denominators.",
+    "Review forms document human judgments; the integrator does not inspect seven original PDFs.",
+    "No verified complete policy-action-indicator triad within six investigated proposals.",
+    "A zero verified triad count does not mean the university has no initiatives or indicators.",
+    "Two human-certified OCR quotations are recorded, not independently revalidated by this script.",
+    "Five impact candidate PDFs are missing; two DOI discrepancies and formal risk-of-bias review remain open.",
+    "Simulation percentiles and benefit-winner counts are conditional on hypothetical assumptions, not confidence intervals or effect estimates.",
+    "2024-2025 reports cannot establish enactment of the updated September 2026 UTN educational model."
+  ],
+  "privacy": {
+    "individual_case_identifiers_exported": false,
+    "source_passages_exported": false,
+    "reviewer_notes_exported": false,
+    "private_entity_mapping_accessed": false,
+    "student_or_teacher_data_accessed": false
+  }
+}

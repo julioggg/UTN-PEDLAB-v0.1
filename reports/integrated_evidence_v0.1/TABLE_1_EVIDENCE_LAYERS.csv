@@ -1,0 +1,21 @@
+﻿evidence_layer,metric,value,denominator_or_scope,scientific_interpretation,source_audit
+institutional_documentary,official_source_documents,7,Seven prespecified UTN PDFs,Public documentary seed corpus; not complete university coverage,reports/utn_public_alignment_v1.2/audit_e5.json
+institutional_documentary,human_adjudicated_retrieval_cases,199,Selected top-k union plus nonretrieved controls,"Passage-level retrieval cases, not unique actions or faculty observations",reports/utn_document_validation_v2.1/audit.json
+institutional_documentary,case_grade_A,39,199 selected case reviews,Documentary evidence grade only; NOT intervention outcome,reports/utn_document_validation_v2.1/audit.json
+institutional_documentary,case_grade_B,26,199 selected case reviews,Documentary evidence grade only; NOT intervention outcome,reports/utn_document_validation_v2.1/audit.json
+institutional_documentary,case_grade_C,134,199 selected case reviews,Documentary evidence grade only; NOT intervention outcome,reports/utn_document_validation_v2.1/audit.json
+institutional_entity_review,unique_documentary_entities,31,39 selected grade-A cases,Human-adjudicated entity equivalence; NOT institution-wide inventory,reports/utn_entity_reconciliation_v2.2/audit.json
+institutional_entity_review,distinct_priority_entities,22,39 selected grade-A cases,"Entity role, not independently observed teaching implementation",reports/utn_entity_reconciliation_v2.2/audit.json
+institutional_entity_review,distinct_action_entities,7,39 selected grade-A cases,"Entity role, not independently observed teaching implementation",reports/utn_entity_reconciliation_v2.2/audit.json
+institutional_entity_review,distinct_indicator_entities,2,39 selected grade-A cases,"Entity role, not independently observed teaching implementation",reports/utn_entity_reconciliation_v2.2/audit.json
+institutional_entity_review,complete_P_A_I_triads,0,Six partial link proposals examined,No complete link demonstrated among proposals; not proof of university absence,reports/utn_entity_reconciliation_v2.2/audit.json
+institutional_entity_review,OCR_literal_quotations_recorded_certified,2,23 OCR cases in selected grade-A set,Recorded human check; software did not inspect original PDF images,reports/utn_entity_reconciliation_v2.2/audit.json
+exploratory_bibliography,OpenAlex_candidate_records,381,Exploratory discovery corpus,Not systematic or exhaustive PRISMA coverage,reports/human_validation_v0.7/audit.json
+exploratory_bibliography,reviewed_records,150,Rank-stratified sample of 381,"Two-reader classification, not clinical trial-quality review",reports/human_validation_v0.7/audit.json
+primary_literature,impact_candidate_publications,28,Selected candidate publications,Candidate design only; not verified causal effects,reports/primary_source_verification_v1.1/audit.json
+primary_literature,source_PDFs_audited,23,28 impact candidates,Five candidate PDFs remain missing,reports/primary_source_verification_v1.1/audit.json
+primary_literature,DOI_identity_conflicts,2,23 available source documents,Publication identity/metadata need reconciliation,reports/primary_source_verification_v1.1/audit.json
+primary_literature,causal_effect_coefficients_qualified,0,28 impact candidates,No effect estimates eligible for empirical scenario calibration,reports/primary_source_verification_v1.1/audit.json
+synthetic_simulation,scenarios,1024,Eight-dimensional Latin hypercube,"Hypothetical parameter exploration, NOT observed UTN effects",reports/hpc_robustness_v0.4/audit.json
+synthetic_simulation,policy_evaluations,163840,1024 scenarios × 32 replicates × five policies,"Simulation evaluations, not independent human observations",reports/hpc_robustness_v0.4/audit.json
+synthetic_simulation,model_surrogate_count,2,Synthetic policy contrasts,"Surrogate fit concerns simulator behavior, not external validity or pedagogy",reports/decision_audit_v0.5/audit.json

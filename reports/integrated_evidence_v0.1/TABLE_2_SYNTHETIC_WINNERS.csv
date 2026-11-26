@@ -1,0 +1,5 @@
+﻿policy,scenario_benefit_only_wins,scenarios,selection_rule
+P1_general_workshop,235,1024,highest synthetic mean benefit only; ignores costs and equity
+P2_targeted_mentoring,159,1024,highest synthetic mean benefit only; ignores costs and equity
+P3_integrated_lab,295,1024,highest synthetic mean benefit only; ignores costs and equity
+P4_reassessed_lab,335,1024,highest synthetic mean benefit only; ignores costs and equity

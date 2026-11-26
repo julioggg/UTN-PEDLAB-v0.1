@@ -1,0 +1,3 @@
+﻿synthetic_paired_comparison,scenario_mean,scenario_median,scenario_p025,scenario_p975,share_positive_over_1024_scenarios,interpretation
+P3_minus_P1_paired,0.007126088738317285,0.006365581038910405,'-0.009399458609560528,0.027248438940360397,0.7666015625,Scenario-design dispersion; NOT empirical CI or causal effect
+P3_minus_P4_paired,0.0006571580691078805,0.0007260124433348721,'-0.0015846275336703164,0.0033105067556226226,0.5927734375,Scenario-design dispersion; NOT empirical CI or causal effect
