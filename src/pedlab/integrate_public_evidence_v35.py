@@ -314,7 +314,7 @@ def csv_bytes(rows, fields):
         safe = {}
         for field in fields:
             value = str(row.get(field, ""))
-            if ((value.lstrip().startswith(("=", "+", "-", "@")) and not re.fullmatch(r"[+-]?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:[eE][+-]?\\d+)?", value.strip())) or value.startswith(("\t", "\r", "\n"))):
+            if ((value.lstrip().startswith(("=", "+", "-", "@")) and not re.fullmatch(r"[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?", value.strip())) or value.startswith(("\t", "\r", "\n"))):
                 value = "'" + value
             safe[field] = value
         writer.writerow(safe)
