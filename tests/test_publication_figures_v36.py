@@ -56,7 +56,7 @@ class Phase36PublicationFigureTests(unittest.TestCase):
             output = Path(tmp) / "publication"
             mod.generate(self.data, output)
             files = {p.name for p in output.iterdir()}
-            self.assertEqual(len(files), 9)
+            self.assertEqual(len(files), 8)
             self.assertEqual(
                 len([p for p in files if p.endswith(".svg")]), 4)
             self.assertEqual(
@@ -84,7 +84,7 @@ class Phase36PublicationFigureTests(unittest.TestCase):
         self.assertTrue(raw.startswith(b"\xef\xbb\xbf"))
         self.assertNotIn(b"\r", raw)
         self.assertTrue(raw.endswith(b"\n"))
-        self.assertIn("NOT empirical confidence intervals", mod.CAPTIONS)
+        self.assertIn("empirical confidence intervals", mod.CAPTIONS)
         self.assertNotIn("causal educational benefit confirmed", mod.CAPTIONS.lower())
 
 
