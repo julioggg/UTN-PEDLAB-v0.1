@@ -132,8 +132,7 @@ def compile_packet(rank_rows, master_rows, selected, raw_works):
             "title": safe_cell(m.get("title")),
             "publication_year": safe_cell(m.get("publication_year")),
             "type": safe_cell(m.get("type")),
-            "abstract_text_public_metadata": safe_cell(text, maxlen=20000)
-            if not text[:1] in ("=", "+", "-", "@") else "'" + text,
+            "abstract_text_public_metadata": safe_cell(text, limit=20000),
             "abstract_availability": "indexed_openalex" if has_abstract else "MISSING_VERIFY_SOURCE",
             "eligibility_decision": "",
             "eligibility_reason_code": "",
