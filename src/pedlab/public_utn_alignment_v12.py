@@ -113,24 +113,54 @@ def collect(registry=REGISTRY,root=ROOT):
     return manifest
 
 def extract_pdf_pages(pdf):
+    """Read PDF text while retaining empty pages and their original numbers."""
     pdf=Path(pdf)
+    errors=[]
     if shutil.which("pdftotext"):
-        proc=subprocess.run(["pdftotext","-enc","UTF-8","-layout",str(pdf),"-"],
-                            capture_output=True,text=True,timeout=90)
-        if proc.returncode==0 and proc.stdout.strip():
-            return [p.strip() for p in proc.stdout.rstrip("\f").split("\f")]
+        try:
+            proc=subprocess.run(
+                ["pdftotext","-enc","UTF-8","-layout",str(pdf),"-"],
+                capture_output=True,text=True,timeout=120)
+            if proc.returncode==0 and proc.stdout.strip():
+                return [p.strip() for p in proc.stdout.rstrip("\f").split("\f")]
+            errors.append("pdftotext failed/empty: "+(proc.stderr or "").strip()[:170])
+        except (OSError,subprocess.TimeoutExpired) as exc:
+            errors.append("pdftotext: "+str(exc)[:170])
     try:
         import fitz
         with fitz.open(str(pdf)) as doc:
-            return [page.get_text(sort=True).strip() for page in doc]
-    except ImportError:
-        pass
+            pages=[page.get_text(sort=True).strip() for page in doc]
+        if any(pages):
+            return pages
+        errors.append("PyMuPDF: all pages returned empty text")
+    except (ImportError,RuntimeError,ValueError,OSError) as exc:
+        errors.append("PyMuPDF: "+str(exc)[:170])
     try:
         from pypdf import PdfReader
-        reader=PdfReader(str(pdf))
-        return [(page.extract_text() or "").strip() for page in reader.pages]
-    except ImportError as exc:
-        raise RuntimeError("Need pdftotext command, pymupdf (fitz) or pypdf for PDF text extraction") from exc
+        pages=[(p.extract_text() or "").strip() for p in PdfReader(str(pdf)).pages]
+        if any(pages):
+            return pages
+        errors.append("pypdf: all pages returned empty text")
+    except (ImportError,RuntimeError,ValueError,OSError) as exc:
+        errors.append("pypdf: "+str(exc)[:170])
+    try:
+        from PyPDF2 import PdfReader
+        pages=[(p.extract_text() or "").strip() for p in PdfReader(str(pdf)).pages]
+        if any(pages):
+            return pages
+        errors.append("PyPDF2: all pages returned empty text")
+    except (ImportError,RuntimeError,ValueError,OSError) as exc:
+        errors.append("PyPDF2: "+str(exc)[:170])
+    try:
+        import pdfplumber
+        with pdfplumber.open(str(pdf)) as doc:
+            pages=[(p.extract_text() or "").strip() for p in doc.pages]
+        if any(pages):
+            return pages
+        errors.append("pdfplumber: all pages returned empty text")
+    except (ImportError,RuntimeError,ValueError,OSError) as exc:
+        errors.append("pdfplumber: "+str(exc)[:170])
+    raise RuntimeError("No PDF text backend succeeded. "+("; ".join(errors))[:700])
 
 def page_chunks(page,window_words=110,overlap_words=16):
     if not 50<=window_words<=250 or not 0<=overlap_words<window_words:
@@ -180,7 +210,16 @@ def extract(registry=REGISTRY,root=ROOT):
         {"source_stats":stats,"n_chunks":len(pieces),"pages_jsonl_sha256":sha(path.read_bytes()),
          "note":"Text and page chunks stored ONLY in gitignored results/"},
         indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    for x in stats:
+        print("EXTRACT SOURCE:",x["id"],"state:",x["state"],
+              "pages:",x["pages"],"chunks:",x["chunks"],
+              "error:",x.get("error",""),flush=True)
     print("Extracted",len(pieces),"page-aware chunks from",sum(x["state"]=="ok" for x in stats),"documents")
+    if not pieces:
+        raise RuntimeError(
+            "All documents failed extraction. PDFs are retained. "
+            "Inspect results/utn_public_alignment_v1.2/extraction.json "
+            "and run hpc/22_repair_public_utn_pdf_extraction.sh.")
     return pieces,stats
 
 def words(s):
