@@ -14,3 +14,5 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -m unittest discover -s tests -v
+      - name: Exercise eight-figure CEDIA packaging workflow
+        run: bash hpc/36c_regenerate_and_package_eight_figures.sh
