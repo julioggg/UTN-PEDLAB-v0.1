@@ -109,7 +109,7 @@ def expected_flags(r):
         flags.append("OCR_REQUIRES_VERIFICACION_VISUAL")
     if r["preliminary_consensus_grade"]=="A":
         flags.append("GRADO_A_REQUIERE_FUNDAMENTO_DIRECTO")
-    if r["source_matches_A"]!="yes" or r["source_matches_B"]!="yes":
+    if r["reviewer_A_source_matches"]!="yes" or r["reviewer_B_source_matches"]!="yes":
         flags.append("CITA_O_PAGINA_DUDOSA")
     return ";".join(flags or ["CONTROL_DE_ACUERDO_PRELIMINAR"])
 
