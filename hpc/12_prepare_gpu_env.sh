@@ -83,8 +83,26 @@ export PIP_NO_CACHE_DIR=1
 export PIP_DISABLE_PIP_VERSION_CHECK=1
 python3 -m venv "$BASE/venv"
 PY="$BASE/venv/bin/python"
-"$PY" -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cu121 "torch==2.5.1"
-"$PY" -m pip install --no-cache-dir "numpy<2" "transformers==4.48.3" "sentence-transformers==3.4.1"
+# PyTorch's CUDA index alone does NOT contain all Python build/dependency wheels.
+# First resolve generic dependencies using normal PyPI, as pip 26 rejected
+# some metadata mirrors and could not locate flit_core in the CUDA-only index.
+"$PY" -m pip install --no-cache-dir --only-binary=:all: \
+  --index-url https://pypi.org/simple \
+  "numpy<2" "Jinja2>=3.1,<4" "typing-extensions>=4.8,<5" \
+  "filelock" "fsspec" "networkx" "sympy==1.13.1" "flit-core>=3.11,<4"
+
+# Pin the precise CUDA build, rather than letting PyPI select a CPU build
+# or a newer CUDA release that may require a newer NVIDIA driver.
+"$PY" -m pip install --no-cache-dir --only-binary=:all: \
+  --index-url https://pypi.org/simple \
+  --extra-index-url https://download.pytorch.org/whl/cu121 \
+  "torch==2.5.1+cu121"
+
+# Other libraries come from PyPI, not from the CUDA-only PyTorch index.
+"$PY" -m pip install --no-cache-dir --only-binary=:all: \
+  --index-url https://pypi.org/simple \
+  "numpy<2" "transformers==4.48.3" "sentence-transformers==3.4.1"
+"$PY" -m pip check
 export PYTHONPATH="$PWD/src"
 export HF_HOME="$BASE/huggingface"
 mkdir -p "$HF_HOME"
