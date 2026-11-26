@@ -64,7 +64,7 @@ class OfficialUTNSourcePackagingTests(unittest.TestCase):
             root,reg,specs=self.fixture(tmp)
             path=root/"pdf/RC_2025.pdf"
             path.write_bytes(path.read_bytes()+b"altered")
-            with patch.dict("sys.modules",{"pypdf":types.SimpleNamespace()}):
+            with patch.dict("sys.modules",{"pypdf":types.SimpleNamespace(PdfReader=lambda *a,**k:None)}):
                 with self.assertRaisesRegex(ValueError,"PDF mismatch"):
                     mod.generate(root,reg,Path(tmp)/"export.zip",specs)
 
@@ -72,7 +72,7 @@ class OfficialUTNSourcePackagingTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root,reg,specs=self.fixture(tmp)
             (root/"pdf/PEDI_2025_2029.pdf").unlink()
-            with patch.dict("sys.modules",{"pypdf":types.SimpleNamespace()}):
+            with patch.dict("sys.modules",{"pypdf":types.SimpleNamespace(PdfReader=lambda *a,**k:None)}):
                 with self.assertRaises(FileNotFoundError):
                     mod.generate(root,reg,Path(tmp)/"export.zip",specs)
 
