@@ -10,7 +10,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
-from .screen_candidates import abstract_local
+from .screen_candidates import abstract_local, safe_cell
 
 SOURCES = (
     Path("data/raw/openalex_pilot.jsonl"),
@@ -60,6 +60,7 @@ def main():
     parser = argparse.ArgumentParser(description="HPC GPU OpenAlex semantic triage")
     parser.add_argument("--model", default="intfloat/multilingual-e5-base")
     parser.add_argument("--batch", type=int, default=8)
+    parser.add_argument("--expected-works", type=int, default=None)
     parser.add_argument("--out", default="results/semantic_v0.4")
     parser.add_argument("--report", default="reports/semantic_triage_v0.4")
     args = parser.parse_args()
@@ -78,6 +79,10 @@ def main():
     if not torch.cuda.is_available():
         raise SystemExit("CUDA not visible. Request an authorized CEDIA GPU/MIG allocation.")
     works, provenance = load_verified()
+    if not works:
+        raise ValueError("No OpenAlex works available; refusing empty GPU experiment")
+    if args.expected_works is not None and len(works) != args.expected_works:
+        raise ValueError(f"Expected {args.expected_works} OpenAlex records; got {len(works)}")
     passages = [metadata_text(w) for w in works]
     model = SentenceTransformer(args.model, device="cuda")
     model.max_seq_length = 512
@@ -94,6 +99,8 @@ def main():
         normalize_embeddings=True, convert_to_numpy=True,
     )
     scores = np.asarray(docs, dtype="float32") @ np.asarray(queries, dtype="float32").T
+    if not np.isfinite(scores).all():
+        raise ValueError("Semantic scores contained NaN/inf; refusing export")
     raw_out = Path(args.out)
     raw_out.mkdir(parents=True, exist_ok=True)
     embedding_path = raw_out / "embeddings.npy"
@@ -106,7 +113,7 @@ def main():
     ] + list(CONCEPTS)
     ranked = []
     for i, w in enumerate(works):
-        row = {key: w.get(key) or "" for key in fields[:5]}
+        row = {key: safe_cell(w.get(key) or "") for key in fields[:5]}
         row["indexed_abstract_present"] = int(bool(w.get("abstract_inverted_index")))
         row["input_tokens_before_truncation"] = lengths[i]
         row.update({concept: round(float(scores[i, j]), 6) for j, concept in enumerate(CONCEPTS)})
@@ -132,6 +139,9 @@ def main():
         "works_processed": len(works),
         "indexed_abstracts": sum(bool(w.get("abstract_inverted_index")) for w in works),
         "documents_exceeding_model_token_limit": sum(n > model.max_seq_length for n in lengths),
+        "documents_missing_abstract": sum(not bool(w.get("abstract_inverted_index")) for w in works),
+        "token_length_max": max(lengths),
+        "token_length_mean": round(sum(lengths) / len(lengths), 2),
         "embedding_dimensions": int(docs.shape[1]),
         "local_embeddings_sha256": hashlib.sha256(embedding_path.read_bytes()).hexdigest(),
         "exported_queue_sha256": hashlib.sha256(queue.read_bytes()).hexdigest(),
