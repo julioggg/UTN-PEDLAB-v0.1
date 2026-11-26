@@ -1,0 +1,45 @@
+{
+  "warning": "SYNTHETIC MODEL ROBUSTNESS ONLY: assumed costs/effects, NOT validated UTN outcomes",
+  "design": "Eight-dimensional Latin hypercube; common random numbers within each replicate across policies",
+  "scenarios": 1024,
+  "replicates_per_scenario": 32,
+  "total_policy_evaluations": 163840,
+  "worker_processes_requested": 28,
+  "scenario_seed": 20261126,
+  "baseline_config_sha256": "4b08fb181c0ff0782622d5f90f2120ef624de8324eaef64b9164d39686c9fd79",
+  "git_commit": "760887537d8cd12e76f832e93af919b9fc9589c1",
+  "slurm_job_id": "38070",
+  "python_version": "3.10.20",
+  "wins_by_mean_policy": {
+    "P2_targeted_mentoring": 159,
+    "P1_general_workshop": 235,
+    "P3_integrated_lab": 295,
+    "P4_reassessed_lab": 335
+  },
+  "paired_policy_contrasts": {
+    "P3_minus_P1_paired": {
+      "mean": 0.007126088738317285,
+      "median": 0.006365581038910405,
+      "p025": -0.009399458609560528,
+      "p975": 0.027248438940360397,
+      "share_above_zero": 0.7666015625
+    },
+    "P3_minus_P4_paired": {
+      "mean": 0.0006571580691078805,
+      "median": 0.0007260124433348721,
+      "p025": -0.0015846275336703164,
+      "p975": 0.0033105067556226226,
+      "share_above_zero": 0.5927734375
+    }
+  },
+  "limitations": [
+    "No verified empirical effect-size priors",
+    "Uncertainty percentiles describe simulated assumptions, not empirical confidence intervals",
+    "No formal mixed-integer optimization performed",
+    "Synthetic context-coverage gap is not a validated equity outcome",
+    "No institutional instructor or student records"
+  ],
+  "exported_csv_sha256": "0216ae0586aa0450e23cf163603a8e8802c165bc2427bba7d6e56e9c3c7279a1",
+  "individual_records": false,
+  "validated_real_world_effects": false
+}

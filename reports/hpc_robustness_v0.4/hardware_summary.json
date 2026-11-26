@@ -1,0 +1,24 @@
+{
+  "warning": "Observed allocation capabilities; GPU visibility does NOT grant GPU allocation",
+  "fields": {
+    "python": "3.10.20",
+    "slurm_cpus_per_task": "32",
+    "cpu_affinity_count": 32,
+    "logical_cpus_visible": 256,
+    "cgroup_memory_limit_gib": null,
+    "packages": {
+      "numpy": true,
+      "scipy": true,
+      "torch": false,
+      "transformers": false,
+      "sentence_transformers": false,
+      "sklearn": true,
+      "faiss": false
+    },
+    "torch_version": null,
+    "torch_cuda_available": null,
+    "torch_cuda_device_count": null,
+    "cuda_devices": [],
+    "nvidia_smi_status": "ok"
+  }
+}
