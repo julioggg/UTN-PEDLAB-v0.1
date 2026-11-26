@@ -24,10 +24,17 @@ def pdf_summary(pdf):
             nonblank+=1
             n_chars+=len(text)
         try:
-            count=len(pg.images)
-        except Exception:
-            count=0
-        if count:
+            resources=pg.get("/Resources")
+            resources=resources.get_object() if resources else {}
+            xobjects=resources.get("/XObject")
+            xobjects=xobjects.get_object() if xobjects else {}
+            has_image=any(
+                obj.get_object().get("/Subtype") == "/Image"
+                for obj in xobjects.values()
+            )
+        except (KeyError,TypeError,ValueError):
+            has_image=False
+        if has_image:
             image_pages+=1
     return {
         "source_id":pdf.stem,"source_pdf_sha256":sha(pdf.read_bytes()),
