@@ -1,0 +1,82 @@
+{
+  "status": "SAMPLE DESIGN ONLY; NO HUMAN LABELS, NO EFFECT SIZE EXTRACTION",
+  "study_type": "exploratory bibliographic E5 ranking validation pilot",
+  "target_corpus": 381,
+  "sample_size": 150,
+  "random_seed": 20261126,
+  "selection_design": "Rank 1-50 full census; SRSWOR n=50 from ranks 51-200; SRSWOR n=50 from ranks 201-381",
+  "strata": [
+    {
+      "stratum": "high_1_50",
+      "rank_min": 1,
+      "rank_max": 50,
+      "population": 50,
+      "selected": 50,
+      "inclusion_probability": 1.0
+    },
+    {
+      "stratum": "middle_51_200",
+      "rank_min": 51,
+      "rank_max": 200,
+      "population": 150,
+      "selected": 50,
+      "inclusion_probability": 0.3333333333333333
+    },
+    {
+      "stratum": "lower_201_381",
+      "rank_min": 201,
+      "rank_max": 381,
+      "population": 181,
+      "selected": 50,
+      "inclusion_probability": 0.27624309392265195
+    }
+  ],
+  "selected_missing_abstract": 21,
+  "selected_original_long_input": 8,
+  "selected_possible_duplicate_title_group": 12,
+  "supplemental_full_long_text_audit_n": 17,
+  "public_input_checksums": {
+    "chunked_e5": "c2dd8461bed233986db5a267b8aa8f2c195363b94991d56898c88fbdc6dd1f80",
+    "master_queue": "4445fcbe3aebc90e314c935484c13e193096090a100ec3cf9544f708dd7b364b"
+  },
+  "local_OpenAlex_provenance": [
+    {
+      "source": "data/raw/openalex_pilot.jsonl",
+      "sha256": "3b70fa516c8c5873925f083951cc82670d0e74760567ed9b494cd54a5505fe3d",
+      "records": 100
+    },
+    {
+      "source": "data/raw/openalex_targeted_v0.2.jsonl",
+      "sha256": "ae5ec92a6a85c06a9e52b632c19587d433b5ac0534af8f74cf880e52a6d171f2",
+      "records": 297
+    }
+  ],
+  "local_reviewer_packets": [
+    "results/human_validation_v0.6/reviewer_A_PRIVATE.csv",
+    "results/human_validation_v0.6/reviewer_B_PRIVATE.csv"
+  ],
+  "local_packets_have_unpublished_abstract_text": true,
+  "public_report_has_abstract_text": false,
+  "reviewers_completed": 0,
+  "screened_works": 0,
+  "adjudicated_labels": 0,
+  "effect_sizes_extracted": 0,
+  "metrics_not_yet_available": [
+    "Interrater agreement",
+    "Cohen kappa",
+    "Precision@50",
+    "weighted rank-stratum relevance prevalence"
+  ],
+  "analysis_guidance": [
+    "Use blinded independent label sheets, then reconcile with documented adjudicator.",
+    "Top-50 is fully sampled, so Precision@50 is estimable once labels exist.",
+    "For prevalence across 381, apply inverse-probability weights per stratum.",
+    "Do not infer Precision@100 or nDCG@100 without appropriate missing-label handling.",
+    "The 17 long-source cases are an additional diagnostic list; not 17 independently validated studies.",
+    "Title-only records require searching primary sources or must remain uncertain."
+  ],
+  "public_report_sha256": {
+    "chunking_sensitivity_cases.csv": "f925393a713f2f78af07e394fcd06dff5137b8b0f4ff6e426e86c54c64d7a165",
+    "sample_manifest.csv": "b10dbc0b1e00e241d200aa92c085827f7862894026977809e2d60c63413b2cc3"
+  }
+}
