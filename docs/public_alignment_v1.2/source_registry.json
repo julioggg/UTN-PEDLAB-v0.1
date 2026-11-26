@@ -1,0 +1,119 @@
+{
+  "version": "v1.2",
+  "cutoff_date": "2026-11-26",
+  "scope": "Only openly accessible, official UTN PDFs: public text does not establish classroom practice. Store raw PDFs in results/ (gitignored).",
+  "sources": [
+    {
+      "id": "PEDI_2025_2029",
+      "title": "Plan Estrategico de Desarrollo Institucional 2025-2029",
+      "url": "https://transparencia.utn.edu.ec/wp-content/uploads/2026/02/1.%20PEDI%202025-2029%20consolidado%20publicaci%C3%B3n_difusi%C3%B3n.pdf",
+      "reference_year": 2025,
+      "roles": [
+        "priority",
+        "planned_indicator"
+      ],
+      "status": "approved strategic plan"
+    },
+    {
+      "id": "MODELO_2026",
+      "title": "Actualizacion del Modelo Educativo UTN (21 Sep 2026)",
+      "url": "https://legislacion.utn.edu.ec/wp-content/uploads/2026/09/Actualizaci%C3%B3n%20Modelo%20Educativo%20UTN.pdf",
+      "reference_year": 2026,
+      "roles": [
+        "priority"
+      ],
+      "status": "approved 21 Sep 2026; resolution UTN-HCU-SO-2026-0234-R"
+    },
+    {
+      "id": "RC_2025",
+      "title": "Informe de Rendicion de Cuentas UTN 2025",
+      "url": "https://www.utn.edu.ec/wp-content/uploads/2026/04/RENDICION-DE-CUENTAS-2025.pdf",
+      "reference_year": 2025,
+      "roles": [
+        "reported_action",
+        "observed_indicator"
+      ],
+      "status": "annual institutional reporting"
+    },
+    {
+      "id": "FORM_RC_2025",
+      "title": "Formulario Preliminar de Rendicion de Cuentas 2025",
+      "url": "https://www.utn.edu.ec/wp-content/uploads/2026/04/FORMULARIO-PRELIMINAR-R.C.2025-C.pdf",
+      "reference_year": 2025,
+      "roles": [
+        "reported_action",
+        "observed_indicator"
+      ],
+      "status": "preliminary form; not independently audited"
+    },
+    {
+      "id": "RC_2024",
+      "title": "Rendicion de Cuentas UTN 2024",
+      "url": "https://transparencia.utn.edu.ec/wp-content/uploads/2025/08/rendicion-de-cuentas-2024-utn.pdf",
+      "reference_year": 2024,
+      "roles": [
+        "reported_action",
+        "observed_indicator"
+      ],
+      "status": "historical pre-2026 baseline"
+    },
+    {
+      "id": "MODELO_2020",
+      "title": "Modelo Educativo UTN 2020 (antecedente)",
+      "url": "https://legislacion.utn.edu.ec/wp-content/uploads/2022/02/Modelo-Educativo-UTN.pdf",
+      "reference_year": 2020,
+      "roles": [
+        "historical_framework"
+      ],
+      "status": "historical model superseded by 2026 update; contextual only"
+    },
+    {
+      "id": "INSTRUCTIVO_2024",
+      "title": "Instructivo de distribucion de actividades academicas",
+      "url": "https://legislacion.utn.edu.ec/wp-content/uploads/2024/10/INSTRUCTIVO-PARA-LA-DISTRIBUCION-DE-ACT-DE%20ENSE%C3%91ANZA-DOCENCIA-INVEST-UTN.pdf",
+      "reference_year": 2024,
+      "roles": [
+        "normative_rule"
+      ],
+      "status": "normative rule, not evidence of observed practice"
+    }
+  ],
+  "priorities": [
+    {
+      "id": "P01",
+      "name": "Evaluacion de docencia y seguimiento",
+      "adopted_year": 2025,
+      "query": "evaluación del desempeño docente seguimiento de la calidad de la enseñanza y retroalimentación de resultados"
+    },
+    {
+      "id": "P02",
+      "name": "Metodologias activas",
+      "adopted_year": 2026,
+      "query": "metodologías activas aprendizaje basado en proyectos aula invertida aprendizaje centrado en el estudiante"
+    },
+    {
+      "id": "P03",
+      "name": "Ajuste curricular",
+      "adopted_year": 2025,
+      "query": "ajustes curriculares rediseño de sílabos resultados de aprendizaje currículo basado en competencias"
+    },
+    {
+      "id": "P04",
+      "name": "Competencias digitales e inteligencia artificial",
+      "adopted_year": 2026,
+      "query": "competencia digital docente inteligencia artificial uso ético tecnología educativa personalización del aprendizaje"
+    },
+    {
+      "id": "P05",
+      "name": "Inclusion y diversidad",
+      "adopted_year": 2026,
+      "query": "educación inclusiva accesibilidad universal ajustes razonables necesidades de aprendizaje equidad"
+    },
+    {
+      "id": "P06",
+      "name": "Desarrollo profesional docente",
+      "adopted_year": 2025,
+      "query": "formación pedagógica de profesores capacitación docente mentoría evaluación de talleres desarrollo profesional"
+    }
+  ]
+}
