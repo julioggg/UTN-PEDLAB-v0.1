@@ -92,6 +92,14 @@ class Phase35PublicEvidenceTests(unittest.TestCase):
         self.assertEqual(summary["evidence_layers"]["distinct_entities_within_selected_A_cases"], 31)
         self.assertFalse(summary["methodological_gates"]["systematic_review_PRISMA_claim_allowed"])
 
+    def test_generated_csv_tables_use_lf_line_endings(self):
+        rows, winners, contrasts, _ = mod.rows_and_summary(
+            self.audits, self.hashes)
+        for records in (rows, winners, contrasts):
+            data = mod.csv_bytes(records, list(records[0]))
+            self.assertNotIn(b"\r", data)
+            self.assertTrue(data.endswith(b"\n"))
+
     def test_read_only_inputs_are_not_rewritten(self):
         before = {
             path: (Path(path).stat().st_mtime_ns, Path(path).read_bytes())
