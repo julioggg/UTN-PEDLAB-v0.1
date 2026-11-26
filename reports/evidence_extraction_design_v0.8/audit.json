@@ -1,0 +1,34 @@
+{
+  "status": "EXTRACTION PACKET CREATED; NO PRIMARY PUBLICATION VERIFIED",
+  "source_provenance_sha256": "252813b3945f788ca701c99ae209a1c7115b5a77c34e040f2788928fdc79c4e9",
+  "n_original_screened": 150,
+  "n_candidates_impact": 28,
+  "n_context": 62,
+  "n_uncertain_kept": 22,
+  "n_original_excluded_unchanged": 38,
+  "n_effect_estimates_extracted": 0,
+  "n_primary_studies_verified": 0,
+  "n_risk_of_bias_assessments_completed": 0,
+  "impact_candidates_missing_doi": 4,
+  "impact_candidates_missing_abstract": 0,
+  "impact_candidates_by_e5_rank_stratum": {
+    "high_1_50": 18,
+    "middle_51_200": 6,
+    "lower_201_381": 4
+  },
+  "impact_candidate_extraction_columns": 40,
+  "private_files_sha256": {
+    "01_IMPACTO_28_CANDIDATOS_PRIVADO.csv": "cab429d37ab6a6e703469637477b8185b8f901f186596dfd77f3e31e21eb1713",
+    "02_CONTEXTO_62_REFERENCIAS_PRIVADO.csv": "f0b1a742f8d833886084f0837d9616e060b6dcd5f67f844eb71fae6deb6dd048",
+    "03_INCIERTOS_22_REGISTROS_PRIVADO.csv": "a8bd7cfd737487262d49fba0dc6ad82981aadf4931d94e5c5725c81896d0d777"
+  },
+  "private_zip_sha256": "1a502cc2c8ab177282c82411200cf833dcd539eaeeb1aa47a8aa0e32c7502b27",
+  "private_titles_or_abstracts_in_public_audit": false,
+  "limitations": [
+    "All 28 impact labels are provisional from v0.7 adjudication",
+    "No new external primary-source verification, causal effect or cost extraction occurred",
+    "Review and assessment of primary studies requires source full texts",
+    "The 22 uncertain works remain uncertain; do not force exclusion",
+    "Bibliographic discovery was exploratory, not an exhaustive systematic review"
+  ]
+}
