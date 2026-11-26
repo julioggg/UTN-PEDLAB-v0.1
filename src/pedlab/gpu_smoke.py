@@ -64,6 +64,8 @@ def run_cuda_test(report):
             return 5
         report["gpu_matrix_test"] = "passed"
         report["result"] = "passed"
+        report["interpretation"] = "Real CUDA operation passed on allocated NVIDIA device"
+        report["warning"] = "CUDA verified for this allocation; not a guarantee of model compatibility"
         return 0
     except Exception as exc:
         # Print error type only, never environment values or credentials.
