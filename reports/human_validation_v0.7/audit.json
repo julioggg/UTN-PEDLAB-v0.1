@@ -1,0 +1,139 @@
+{
+  "status": "PROVISIONAL CONSOLIDATED HUMAN LABELS; 22 UNCERTAIN; NO INDEPENDENT EXTERNAL SOURCE VERIFICATION",
+  "input_documentation": "Five raw reviewer/adjudication files kept only under data/private; SHA256 verified",
+  "private_zip_sha256": "252813b3945f788ca701c99ae209a1c7115b5a77c34e040f2788928fdc79c4e9",
+  "normalized_private_csv_sha256": "1b058cac93f373fe5434122950e259f519f7874c94010cb014eb1c530a5323c5",
+  "sample_manifest_sha256": "b10dbc0b1e00e241d200aa92c085827f7862894026977809e2d60c63413b2cc3",
+  "scope": "OpenAlex exploratory corpus of 381, probability sample of 150, E5 rank-stratified",
+  "n_corpus": 381,
+  "n_sample": 150,
+  "source_reviewers": 2,
+  "sample_classification_counts": {
+    "include_context_candidate": 62,
+    "exclude": 38,
+    "include_impact_candidate": 28,
+    "uncertain": 22
+  },
+  "raw_dual_reviewer_agreement": {
+    "n": 150,
+    "exact_matches": 102,
+    "discrepancies": 48,
+    "observed_agreement": 0.68,
+    "cohen_kappa_nominal": 0.558769,
+    "rater_A_counts": {
+      "include_context_candidate": 72,
+      "uncertain": 30,
+      "include_impact_candidate": 28,
+      "exclude": 20
+    },
+    "rater_B_counts": {
+      "include_context_candidate": 53,
+      "exclude": 49,
+      "include_impact_candidate": 27,
+      "uncertain": 21
+    },
+    "categories": [
+      "exclude",
+      "include_context_candidate",
+      "include_impact_candidate",
+      "uncertain"
+    ],
+    "confusion_counts": {
+      "exclude": {
+        "exclude": 20,
+        "include_context_candidate": 0,
+        "include_impact_candidate": 0,
+        "uncertain": 0
+      },
+      "include_context_candidate": {
+        "exclude": 17,
+        "include_context_candidate": 46,
+        "include_impact_candidate": 7,
+        "uncertain": 2
+      },
+      "include_impact_candidate": {
+        "exclude": 0,
+        "include_context_candidate": 5,
+        "include_impact_candidate": 20,
+        "uncertain": 3
+      },
+      "uncertain": {
+        "exclude": 12,
+        "include_context_candidate": 2,
+        "include_impact_candidate": 0,
+        "uncertain": 16
+      }
+    }
+  },
+  "book_version_conflicts": 2,
+  "top50_classification_counts": {
+    "include_context_candidate": 21,
+    "exclude": 9,
+    "include_impact_candidate": 18,
+    "uncertain": 2
+  },
+  "top50_provisional_relevance_lower": 0.78,
+  "top50_provisional_relevance_upper": 0.82,
+  "top50_impact_candidate_rate": 0.36,
+  "strata": {
+    "high_1_50": {
+      "population": 50,
+      "sample": 50,
+      "counts": {
+        "include_context_candidate": 21,
+        "exclude": 9,
+        "include_impact_candidate": 18,
+        "uncertain": 2
+      }
+    },
+    "middle_51_200": {
+      "population": 150,
+      "sample": 50,
+      "counts": {
+        "exclude": 13,
+        "include_context_candidate": 25,
+        "include_impact_candidate": 6,
+        "uncertain": 6
+      }
+    },
+    "lower_201_381": {
+      "population": 181,
+      "sample": 50,
+      "counts": {
+        "exclude": 16,
+        "include_context_candidate": 16,
+        "include_impact_candidate": 4,
+        "uncertain": 14
+      }
+    }
+  },
+  "corpus_stratified_design_weighted_provisional_rates": {
+    "estimated_share_impact_candidate": 0.132493,
+    "estimated_share_context_candidate": 0.40399,
+    "estimated_share_excluded": 0.278005,
+    "estimated_share_uncertain": 0.185512,
+    "estimated_relevant_lower_uncertain_as_not_relevant": 0.536483,
+    "estimated_relevant_upper_uncertain_as_relevant": 0.721995
+  },
+  "data_protection": {
+    "row_level_labels_exported": false,
+    "raw_abstracts_exported": false,
+    "reviewer_notes_exported": false,
+    "human_names_exported": false
+  },
+  "limitations": [
+    "Reviewers' independent participation and primary-source verification not established from ZIP alone",
+    "Two version conflicts were consolidated by document priority, not rechecked against primary sources",
+    "Twenty-two unresolved uncertain labels retained; no forced inclusion/exclusion",
+    "Impact labels mean eligible CANDIDATES only; no extracted verified intervention effect sizes",
+    "Corpus-wide percentages use design weights, not a simple 150/381 sample proportion",
+    "Reported top50 rates are provisional relevance of consolidated annotations; not external gold-standard ranking accuracy",
+    "This exploratory bibliography is not an exhaustive PRISMA systematic review"
+  ],
+  "next_scientific_actions": [
+    "Verify primary publications and resolve uncertain labels independently",
+    "Reconcile title/version duplicates and confirm that empirical studies are truly primary outcome-bearing trials",
+    "For eligible impact studies, build separate methodological extraction and risk-of-bias assessment",
+    "Only use qualified empirical effect estimates to recalibrate simulation effect and budget parameters"
+  ]
+}
