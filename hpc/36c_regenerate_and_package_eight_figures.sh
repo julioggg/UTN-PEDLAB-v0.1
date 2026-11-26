@@ -35,6 +35,7 @@ python3 -m pedlab.advanced_figures_v36b
 python3 - <<'PY'
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
+from datetime import datetime, timezone
 import hashlib
 import json
 import re
@@ -80,7 +81,15 @@ outdir = Path.home() / "PEDLAB_PARA_DESCARGAR_FASE36"
 outdir.mkdir(parents=True, exist_ok=True)
 zip_file = outdir / "UTN_PEDLAB_FASE36_OCHO_FIGURAS_EDITABLES.zip"
 if zip_file.exists():
-    raise FileExistsError("Refusing to overwrite existing delivered ZIP")
+    # Preserve previously downloaded versions; never overwrite without backup.
+    archive = Path("results/phase36_visual_review_backups_private")
+    archive.mkdir(parents=True, exist_ok=True)
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+    previous = archive / (zip_file.stem + "_previous_" + stamp + zip_file.suffix)
+    if previous.exists():
+        raise FileExistsError("Refusing to replace existing ZIP backup")
+    zip_file.replace(previous)
+    print("Previous ZIP preserved:", previous)
 
 with ZipFile(zip_file, "w", ZIP_DEFLATED, compresslevel=6) as z:
     for label, directory in folders.items():
