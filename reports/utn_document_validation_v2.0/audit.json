@@ -1,0 +1,15 @@
+{
+  "status": "FINAL REVIEW PACKET PREPARED; 107 CONSENSUSES STILL PRELIMINARY",
+  "original_case_count": 199,
+  "already_final_adjudications_unmodified": 92,
+  "preliminary_cases_to_verify": 107,
+  "preliminary_cases_with_OCR": 29,
+  "preliminary_grade_A_cases": 19,
+  "preliminary_cases_with_source_match_doubt": 0,
+  "final_grade_fields_prefilled": 0,
+  "review_packet_sha256": "9fe14d5e882b4667b8e5879600893d271ab51acd4d7cc9aa9bfdc78de3cb2e1a",
+  "private_case_level_data_exported_to_GitHub": false,
+  "source_pdf_pages_individually_certified_by_script": false,
+  "qualifying_classroom_or_causal_effects": 0,
+  "remaining_work": "Human final adjudicator must check all 107 against original source pages"
+}

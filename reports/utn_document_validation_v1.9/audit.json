@@ -1,0 +1,133 @@
+{
+  "status": "92 ADJUDICATED, 107 PRELIMINARY CONSENSUS; FULL 199-CASE ADJUDICATION NOT YET COMPLETE",
+  "source": "private v1.9 adjudication bundle, exact match to phase-27 CEDIA master",
+  "archive_sha256": "c0e14125fddf3f8eef1302b7a3b2d411c6a7a03ac6e9de6ef49354f4a4cedd28",
+  "total_cases": 199,
+  "adjudicated_cases": 92,
+  "preliminary_consensus_cases": 107,
+  "agreement_raw_grade": 0.738693,
+  "cohen_kappa_unweighted_grade": 0.521524,
+  "exact_grade_agreements": 147,
+  "evidence_kind_agreements": 140,
+  "adjudicated_grade_counts": {
+    "A": 20,
+    "B": 12,
+    "C": 60
+  },
+  "preliminary_consensus_grade_counts": {
+    "A": 19,
+    "B": 16,
+    "C": 72
+  },
+  "adjudicated_grade_A_by_role": {
+    "priority": 11,
+    "action": 7,
+    "indicator": 2
+  },
+  "by_role": {
+    "priority": {
+      "n_adjudicated": 29,
+      "adjudicated_grade_counts": {
+        "A": 11,
+        "B": 10,
+        "C": 8
+      },
+      "n_preliminary_consensus": 36,
+      "preliminary_grade_counts": {
+        "A": 18,
+        "B": 4,
+        "C": 14
+      }
+    },
+    "action": {
+      "n_adjudicated": 41,
+      "adjudicated_grade_counts": {
+        "A": 7,
+        "B": 2,
+        "C": 32
+      },
+      "n_preliminary_consensus": 26,
+      "preliminary_grade_counts": {
+        "A": 1,
+        "B": 6,
+        "C": 19
+      }
+    },
+    "indicator": {
+      "n_adjudicated": 22,
+      "adjudicated_grade_counts": {
+        "A": 2,
+        "C": 20
+      },
+      "n_preliminary_consensus": 45,
+      "preliminary_grade_counts": {
+        "B": 6,
+        "C": 39
+      }
+    }
+  },
+  "by_priority": {
+    "P01": {
+      "adjudicated": 16,
+      "adjudicated_grade_A": 4,
+      "preliminary_consensus": 18,
+      "preliminary_grade_A": 1
+    },
+    "P02": {
+      "adjudicated": 18,
+      "adjudicated_grade_A": 6,
+      "preliminary_consensus": 16,
+      "preliminary_grade_A": 6
+    },
+    "P03": {
+      "adjudicated": 10,
+      "adjudicated_grade_A": 2,
+      "preliminary_consensus": 19,
+      "preliminary_grade_A": 4
+    },
+    "P04": {
+      "adjudicated": 7,
+      "adjudicated_grade_A": 0,
+      "preliminary_consensus": 25,
+      "preliminary_grade_A": 8
+    },
+    "P05": {
+      "adjudicated": 24,
+      "adjudicated_grade_A": 7,
+      "preliminary_consensus": 11,
+      "preliminary_grade_A": 0
+    },
+    "P06": {
+      "adjudicated": 17,
+      "adjudicated_grade_A": 1,
+      "preliminary_consensus": 18,
+      "preliminary_grade_A": 0
+    }
+  },
+  "unverified_OCR_case_total": 43,
+  "OCR_cases_adjudicated_with_review_record": 14,
+  "OCR_cases_in_preliminary_consensus": 29,
+  "phase27_engine_source_membership_counts": {
+    "control": 36,
+    "e5": 90,
+    "lexical": 90
+  },
+  "qualified_causal_PEDLAB_effects": 0,
+  "precision_or_recall_estimated": false,
+  "policy_action_indicator_triads_validated": false,
+  "limitations": [
+    "Grade A validates at most the assigned documentary role, not an institutional implementation outcome.",
+    "107 exact reviewer agreements are provisional; they have no signed final adjudication or systematic visual recheck.",
+    "This case-weighted sample includes top-5 engine retrievals plus controls; not a census or random sample of UTN documentation.",
+    "Case counts are NOT counts of distinct institutional activities, indicators or independent observations.",
+    "Reviewer-sidecar visual verification is recorded, not independently repeated by this importer.",
+    "2024/2025 reports cannot prove implementation of the September 2026 education model.",
+    "No independent causal learning-effect estimates or measured teaching competencies."
+  ],
+  "privacy": {
+    "source_excerpts_published": false,
+    "case_ids_published": false,
+    "rationale_or_review_notes_published": false,
+    "original_excel_published": false
+  }
+}

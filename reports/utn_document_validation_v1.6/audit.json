@@ -1,0 +1,70 @@
+{
+  "status": "PRIVATE BLINDED HUMAN REVIEW PACKETS PREPARED; NO VERIFIED ALIGNMENTS",
+  "study_cutoff": "2026-11-26",
+  "source_pdf_registry_sha256": "9df436a3cbc87c2adca2413e958d4f4d696ebd9974999dc3d199ca16708dfd05",
+  "ocr_augmented_pages_sha256": "ffaec525f0b9648c346a2a63fbdf4d463bd49210a49a58c58dfbdaa43be889c7",
+  "n_lexical_retrievals": 90,
+  "n_e5_retrievals": 90,
+  "unique_retrieved_union": 163,
+  "overlap_lexical_and_e5": 17,
+  "retrieved_only_lexical": 73,
+  "retrieved_only_e5": 73,
+  "overlap_fraction_of_each_top5_list": 0.188889,
+  "overlap_by_priority_and_evidence_role": {
+    "P01": {
+      "priority": 2,
+      "action": 0,
+      "indicator": 0
+    },
+    "P02": {
+      "priority": 0,
+      "action": 1,
+      "indicator": 1
+    },
+    "P03": {
+      "priority": 1,
+      "action": 3,
+      "indicator": 3
+    },
+    "P04": {
+      "priority": 2,
+      "action": 1,
+      "indicator": 1
+    },
+    "P05": {
+      "priority": 1,
+      "action": 0,
+      "indicator": 0
+    },
+    "P06": {
+      "priority": 1,
+      "action": 0,
+      "indicator": 0
+    }
+  },
+  "records_referencing_unverified_ocr": 43,
+  "sampling_controls_per_priority_role_requested": 2,
+  "control_sample_size": 36,
+  "total_cases_each_independent_reviewer": 199,
+  "priority_domains": 6,
+  "evidence_roles": 3,
+  "agreement_calculated": false,
+  "num_verified_links": 0,
+  "num_ocr_pages_human_validated": 0,
+  "review_packages_are_private": true,
+  "reviewer_packet_zip_sha256": {
+    "A": "0107d6a8236aaad646df4d26ede77298a47a39c8475b641a295e7928287a74cb",
+    "B": "897d9666afbb092fd76216d734e4b616a49974e369cf6aff4164cbbd1b30401a"
+  },
+  "limitations": [
+    "Two top-5 retrieval engines are evaluated on an identical OCR-augmented seven-source UTN corpus",
+    "A candidate is a priority × role × source-page-offset, not necessarily a unique real-world action or indicator",
+    "Control cases are randomly sampled from nonretrieved eligible passages, not known negative evidence",
+    "This sample supports retrieval screening and within-corpus sensitivity checks, not corpus-wide recall",
+    "All grades are blank pending two independent reviewers and adjudication",
+    "The September 2026 model cannot be shown implemented by 2024/25 reports",
+    "OCR transcripts require comparison with scanned PDF page images"
+  ],
+  "public_report_contains_private_passages": false,
+  "public_report_contains_row_level_ids_or_scores": false
+}
