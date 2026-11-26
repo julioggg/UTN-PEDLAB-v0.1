@@ -1,0 +1,111 @@
+{
+  "status": "FINAL HUMAN REVIEW RECORDED FOR 199 DISTINCT RETRIEVAL CASES; TRIADS AND PEDAGOGICAL IMPLEMENTATION NOT VALIDATED",
+  "case_level_final_decisions_recorded": 199,
+  "original_phase29_adjudications_preserved": 92,
+  "new_phase31_review_decisions": 107,
+  "grades_A_direct": 39,
+  "grades_B_partial": 26,
+  "grades_C_thematic_only": 134,
+  "grades_D_contradiction": 0,
+  "grades_U_unverifiable": 0,
+  "grade_distribution_by_requested_role": {
+    "priority": {
+      "A": 29,
+      "B": 14,
+      "C": 22
+    },
+    "action": {
+      "A": 8,
+      "B": 8,
+      "C": 51
+    },
+    "indicator": {
+      "A": 2,
+      "B": 4,
+      "C": 61
+    }
+  },
+  "grade_distribution_by_priority": {
+    "P01": {
+      "A": 5,
+      "B": 6,
+      "C": 23
+    },
+    "P02": {
+      "A": 12,
+      "B": 4,
+      "C": 18
+    },
+    "P03": {
+      "A": 6,
+      "B": 2,
+      "C": 21
+    },
+    "P04": {
+      "A": 8,
+      "B": 1,
+      "C": 23
+    },
+    "P05": {
+      "A": 7,
+      "B": 7,
+      "C": 21
+    },
+    "P06": {
+      "A": 1,
+      "B": 6,
+      "C": 28
+    }
+  },
+  "source_OCR_case_count": 43,
+  "OCR_literal_quote_status": {
+    "no": 27,
+    "yes": 2,
+    "not_separately_recorded": 14
+  },
+  "OCR_cases_without_exact_verbatim_certification": 41,
+  "preliminary_grade_B_to_final_C_changes": 2,
+  "prior_inter_rater_grade_agreement": 0.738693,
+  "prior_cohen_kappa_unweighted": 0.521524,
+  "retrieval_membership_descriptive_not_generalizable_precision": {
+    "lexical": {
+      "case_count": 90,
+      "grade_A": 22,
+      "grade_B": 19,
+      "grade_C": 49
+    },
+    "e5": {
+      "case_count": 90,
+      "grade_A": 21,
+      "grade_B": 7,
+      "grade_C": 62
+    },
+    "audit_control": {
+      "case_count": 36,
+      "grade_A": 3,
+      "grade_B": 3,
+      "grade_C": 30
+    }
+  },
+  "final_case_ids_and_individual_source_text_published": false,
+  "causal_PEDLAB_effects_measured": 0,
+  "distinct_institutional_actions_or_indicators_deduplicated": false,
+  "verified_policy_action_indicator_triads": 0,
+  "limitations": [
+    "Final case-level review is recorded in user-provided forms; the script does not independently re-read 7 PDFs.",
+    "27 phase-31 OCR fragments lack exact verbatim quotation certification; 14 earlier OCR cases did not record this separate check.",
+    "A reported source is not observed classroom implementation or a student learning outcome.",
+    "The same action or metric may appear in multiple cases and/or priorities; case counts are not counts of unique actions.",
+    "2024–2025 records cannot demonstrate enactment of the September 2026 education model.",
+    "The 199 top-k union-plus-controls sample does not estimate whole-university documentary coverage, recall or intervention effects.",
+    "Cohen kappa refers to the original independent A/B judgments, not to final adjudicated labels."
+  ],
+  "privacy": {
+    "pdfs_and_OCR_text_public": false,
+    "individual_case_grades_public": false,
+    "source_passages_or_adjudication_notes_public": false
+  },
+  "phase31_user_CSV_sha256": "bfa846bf76b3d991d0ed123032e08fe47a116213ec6e9aa228094c2ebb610082",
+  "phase31_private_bundle_sha256": "0898861210c8400b3dd22dfc62f1d1e768c4c6a146b6fd99b7e3154ae3897f18",
+  "phase29_original_bundle_sha256": "c0e14125fddf3f8eef1302b7a3b2d411c6a7a03ac6e9de6ef49354f4a4cedd28"
+}
