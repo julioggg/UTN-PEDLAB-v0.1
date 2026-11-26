@@ -1,0 +1,52 @@
+{
+  "warning": "UNSCREENED bibliographic discovery; semantic cosine scores are NOT study eligibility, quality, or effect sizes",
+  "method": "Same pinned multilingual E5; token-safe title+abstract windows; length-weighted normalized pooling",
+  "model_name": "intfloat/multilingual-e5-base",
+  "model_revision_requested": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "model_revision_loaded": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "torch_version": "2.5.1+cu121",
+  "gpu": "NVIDIA A100-SXM4-40GB MIG 2g.10gb",
+  "visible_gpu_gib": 9.62,
+  "works": 381,
+  "works_with_abstracts": 323,
+  "title_only_records": 58,
+  "long_full_input_records": 17,
+  "total_passage_windows": 398,
+  "max_window_tokens": 504,
+  "abstract_tokens_uncovered": 0,
+  "old_report_sha256": "02c19c4cc78359871e6bd02ea91a36d115d838e5efd69ebfaf073e1e26d3d504",
+  "top_k_rank_comparison": {
+    "top_10_overlap": 9,
+    "top_25_overlap": 24,
+    "top_50_overlap": 48,
+    "top_100_overlap": 97,
+    "mean_absolute_rank_change": 3.800524934383202,
+    "max_absolute_rank_change": 172
+  },
+  "short_input_max_abs_faculty_score_delta": 1e-06,
+  "old_vs_new_long_records_mean_abs_rank_shift": 42.588235294117645,
+  "new_queue_sha256": "c2dd8461bed233986db5a267b8aa8f2c195363b94991d56898c88fbdc6dd1f80",
+  "local_vectors_sha256": "294f331aef28808c8c374dddffff6c9ee0370231de4064870e91ef0cd42c2c9a",
+  "provenance": [
+    {
+      "source": "data/raw/openalex_pilot.jsonl",
+      "sha256": "3b70fa516c8c5873925f083951cc82670d0e74760567ed9b494cd54a5505fe3d",
+      "records": 100
+    },
+    {
+      "source": "data/raw/openalex_targeted_v0.2.jsonl",
+      "sha256": "ae5ec92a6a85c06a9e52b632c19587d433b5ac0534af8f74cf880e52a6d171f2",
+      "records": 297
+    }
+  ],
+  "slurm_job_id": "38084",
+  "human_screened": 0,
+  "effects_extracted": 0,
+  "limitations": [
+    "Chunk pooling is a heuristic without ground-truth relevance labels",
+    "57+ title-only records cannot be corrected without source abstracts",
+    "Token-decoded windows can alter punctuation/word boundaries",
+    "Embedding all passages does not confer quality appraisal or causal effects",
+    "No automatic record inclusion/exclusion or empirical policy calibration"
+  ]
+}
