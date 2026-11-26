@@ -45,6 +45,7 @@ if not torch.cuda.is_available():
     raise SystemExit("ERROR: torch is available but no CUDA/MIG device is visible. Request a GPU allocation.")
 print("CUDA GPU:",torch.cuda.get_device_name(0))
 PY
+"$PY" -m pedlab.public_utn_alignment_v12 lexical --k 5
 "$PY" -m pedlab.public_utn_alignment_v12 e5 --batch 4 --k 5
 echo
 cat reports/utn_public_alignment_v1.2/audit_e5.json
