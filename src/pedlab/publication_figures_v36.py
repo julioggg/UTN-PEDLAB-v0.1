@@ -203,18 +203,28 @@ def chart_grade_domains(data):
     x_start, pixel_per_case = 370, 17
     for i, row in enumerate(rows):
         y = start_y + i * stride
-        label = row["priority_domain"]
-        if len(label) > 30:
-            label = label[:29] + "…"
-        parts.append(text(65, y + 21, row["priority_id"] + "  " + label, 17))
+        # Preserve entire source-domain labels; wrap the two longest labels.
+        wrapped = {
+            "P01": ("Evaluacion de docencia", "y seguimiento"),
+            "P04": ("Competencias digitales", "e inteligencia artificial"),
+        }
+        if row["priority_id"] in wrapped:
+            first, second = wrapped[row["priority_id"]]
+            parts.append(text(65, y + 14, row["priority_id"] + "  " + first, 16))
+            parts.append(text(112, y + 34, second, 15, COLORS["muted"]))
+        else:
+            parts.append(text(65, y + 21,
+                              row["priority_id"] + "  " + row["priority_domain"], 16))
         x = x_start
         for grade in "ABC":
             n = row["grade_" + grade]
             w = n * pixel_per_case
             parts.append(rect(x, y, w, 30, COLORS[grade], 2))
-            if w > 35:
-                parts.append(text(x + w/2, y + 21, n, 15,
-                                  COLORS["white"] if grade in "AB" else COLORS["navy"],
+            # The smallest one- and two-case segments still need visible counts.
+            if w >= 16:
+                parts.append(text(x + w/2, y + 21, n,
+                                  13 if w < 36 else 15,
+                                  COLORS["white"] if grade == "A" else COLORS["navy"],
                                   700, "middle"))
             x += w
         parts.append(text(1095, y + 22, "n=" + str(row["total"]), 17,
@@ -274,8 +284,13 @@ def chart_budget(data):
                 parts.append(rect(round(x,2), y, round(w,2), 44, COLORS[p], 2))
                 if w >= 35:
                     parts.append(text(x+w/2, y+29, n, 19, COLORS["white"], 700, "middle"))
+                else:
+                    # Label thin 2- and 3-scenario segments above their bars.
+                    parts.append(text(x+w/2, y-8, n, 16, COLORS["navy"], 700, "middle"))
             x += w
         parts.append(text(1125, y+28, "256", 19, COLORS["muted"]))
+    parts.append(text(320, 606, "P2: zero benefit-only wins in budget quartile 4",
+                      16, COLORS["muted"]))
     return svg_frame(
         "Benefit-only winners vary with simulated budget",
         "Policy with highest assumed mean benefit; costs and equity excluded from selection",
@@ -298,7 +313,7 @@ def chart_contrasts(data):
                           COLORS["muted"] if tick==0 else COLORS["line"],
                           2.3 if tick==0 else 1,
                           None if tick==0 else "5 5"))
-        parts.append(text(round(x,2), 570, f"{tick:+.2f}", 18,
+        parts.append(text(round(x,2), 570, "0" if tick == 0 else f"{tick:+.2f}", 18,
                           COLORS["muted"], anchor="middle"))
     labels = {"P3_minus_P1_paired": "Integrated lab – workshop",
               "P3_minus_P4_paired": "Integrated – reassessed"}
