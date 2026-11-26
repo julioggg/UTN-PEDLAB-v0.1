@@ -18,6 +18,8 @@ class UTNDocumentReviewPhase27Tests(unittest.TestCase):
              "reference_year":2026,"roles":["priority"]},
             {"id":"S_REPORT","title":"Official annual report","url":"https://www.utn.edu.ec/report.pdf",
              "reference_year":2025,"roles":["reported_action","observed_indicator"]},
+            {"id":"S_HIST","title":"Official historical model","url":"https://www.utn.edu.ec/history.pdf",
+             "reference_year":2020,"roles":["historical_framework"]},
           ],
           "priorities":[{"id":"P%02d"%i,"name":"Domain %d"%i,
                          "query":"pedagogical policy","adopted_year":2026 if i%2==0 else 2025}
@@ -109,7 +111,7 @@ class UTNDocumentReviewPhase27Tests(unittest.TestCase):
             self.assertEqual(pub["n_e5_retrievals"],90)
             self.assertEqual(pub["num_verified_links"],0)
             self.assertNotIn("Official source passage",json.dumps(pub))
-            self.assertEqual(pub["records_referencing_unverified_ocr"],48)
+            self.assertEqual(pub["records_referencing_unverified_ocr"],54)
 
     def test_formula_injection_guard(self):
         for cell in ("=NOW()","+1+2","-2+3","@SUM(A1)","\t=foo"):
@@ -125,7 +127,7 @@ class UTNDocumentReviewPhase27Tests(unittest.TestCase):
 
     def test_candidate_key_stable_across_engines(self):
         cfg,pieces,lookup,engines=self.fixtures()
-        l=engines["lexical"][2]
+        l=engines["lexical"][0]
         e=engines["e5"][0]
         self.assertNotEqual(m.case_key(l),m.case_key(e))
         copy=dict(l)
