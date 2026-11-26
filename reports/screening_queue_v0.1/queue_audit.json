@@ -1,0 +1,22 @@
+{
+  "warning": "UNSCREENED metadata; heuristic priority is NOT study inclusion",
+  "raw_sha256_verified": "3b70fa516c8c5873925f083951cc82670d0e74760567ed9b494cd54a5505fe3d",
+  "retrieval_utc": "2026-11-26T01:07:23.665673+00:00",
+  "retrieval_source_commit": "fbbf189a2fcb2fbbc235e6b41df4d2097df88cb6",
+  "queue_rows": 100,
+  "human_screened": 0,
+  "verified_effect_sizes": 0,
+  "priority_counts": {
+    "A_review_first": 22,
+    "B_review_second": 47,
+    "C_review_third": 31
+  },
+  "queue_sha256": "f815412a33ab2ccb56e3a66f9e8dd1856b1b1bc980188bb2eb82b08eeb85ea07",
+  "abstracts_exported": false,
+  "limitations": [
+    "Only top-25 results from each initial OpenAlex query; NOT exhaustive",
+    "English lexical heuristic may miss multilingual or differently worded research",
+    "All records retained regardless of heuristic score",
+    "Human review and source verification required"
+  ]
+}
