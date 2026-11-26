@@ -203,18 +203,25 @@ def chart_grade_domains(data):
     x_start, pixel_per_case = 370, 17
     for i, row in enumerate(rows):
         y = start_y + i * stride
-        # Preserve entire source-domain labels; wrap the two longest labels.
-        wrapped = {
-            "P01": ("Evaluacion de docencia", "y seguimiento"),
-            "P04": ("Competencias digitales", "e inteligencia artificial"),
+        # English display labels are editorial translations of the six
+        # original Spanish policy domains. Counts remain keyed by source ID.
+        translations = {
+            "P01": ("Teaching evaluation", "and follow-up"),
+            "P02": ("Active methodologies",),
+            "P03": ("Curriculum adjustments",),
+            "P04": ("Digital skills and AI",),
+            "P05": ("Inclusion and diversity",),
+            "P06": ("Faculty development",),
         }
-        if row["priority_id"] in wrapped:
-            first, second = wrapped[row["priority_id"]]
-            parts.append(text(65, y + 14, row["priority_id"] + "  " + first, 16))
-            parts.append(text(112, y + 34, second, 15, COLORS["muted"]))
+        domain_labels = translations[row["priority_id"]]
+        if len(domain_labels) == 2:
+            parts.append(text(65, y + 14,
+                              row["priority_id"] + "  " + domain_labels[0], 16))
+            parts.append(text(112, y + 34, domain_labels[1],
+                              15, COLORS["muted"]))
         else:
             parts.append(text(65, y + 21,
-                              row["priority_id"] + "  " + row["priority_domain"], 16))
+                              row["priority_id"] + "  " + domain_labels[0], 16))
         x = x_start
         for grade in "ABC":
             n = row["grade_" + grade]
