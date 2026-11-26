@@ -412,7 +412,7 @@ def main():
     stats=json.loads((ROOT/"extraction.json").read_text(encoding="utf-8"))["source_stats"]
     report=report_aggregates(cfg,pieces,stats,queue,args.stage,model_meta)
     print("SUCCESS: candidate documentary links (not verified):",len(queue))
-    print("PUBLIC AGGREGATES:",REPORT/"audit_"+args.stage+".json")
+    print("PUBLIC AGGREGATES:",REPORT/("audit_"+args.stage+".json"))
     print("PRIVATE HUMAN REVIEW QUEUE:",ROOT/("link_candidates_"+args.stage+".csv"))
     print("Verified institutional policy-action-indicator links: 0")
 
