@@ -1,0 +1,34 @@
+{
+  "phase": "exploratory targeted retrieval: NOT systematic review",
+  "search_field": "search.title_and_abstract",
+  "start_date": "2016-01-01",
+  "end_date": "2026-11-25",
+  "per_page": 50,
+  "pages_per_query": 1,
+  "queries": [
+    {
+      "id": "T1_intervention_outcomes",
+      "query": "(\"faculty development\" OR \"academic development\") AND (\"higher education\" OR university) AND (evaluation OR impact OR effectiveness)"
+    },
+    {
+      "id": "T2_class_observation",
+      "query": "(\"peer observation of teaching\" OR \"peer review of teaching\" OR \"classroom observation\") AND (university OR \"higher education\")"
+    },
+    {
+      "id": "T3_student_outcomes",
+      "query": "(\"faculty development\" OR \"academic development\" OR \"teacher professional development\") AND (\"student learning\" OR \"student outcomes\" OR \"learning outcomes\")"
+    },
+    {
+      "id": "T4_pedagogical_competence",
+      "query": "(\"pedagogical competence\" OR \"teaching competence\" OR \"pedagogical competencies\") AND (university OR \"higher education\")"
+    },
+    {
+      "id": "T5_mentoring_coaching",
+      "query": "(\"faculty development\" OR \"academic development\") AND (mentoring OR coaching OR workshops)"
+    },
+    {
+      "id": "T6_digital_governance",
+      "query": "(\"higher education\" OR university) AND (\"learning analytics\" OR \"artificial intelligence\") AND (\"faculty development\" OR \"academic development\")"
+    }
+  ]
+}
