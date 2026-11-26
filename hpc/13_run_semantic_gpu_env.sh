@@ -31,12 +31,15 @@ export OPENBLAS_NUM_THREADS=1
 export OMP_NUM_THREADS=4
 export MKL_NUM_THREADS=4
 mkdir -p "$HF_HOME"
+echo "Hugging Face model cache: $HF_HOME (requires quota and network access)"
+df -h "$HF_HOME" || true
 "$PY" -m pedlab.gpu_smoke --out "results/gpu_preflight/semantic_before_$JOB.json"
 echo "CUDA passed; starting multilingual-e5-base semantic triage."
 echo "The public Hugging Face encoder may be downloaded into your private cache."
 "$PY" -m pedlab.semantic_gpu \
   --model intfloat/multilingual-e5-base \
   --batch 8 \
+  --expected-works 381 \
   --out results/semantic_v0.4 \
   --report reports/semantic_triage_v0.4
 echo "SUCCESS: semantic triage. Review the aggregate report before Git commit."
