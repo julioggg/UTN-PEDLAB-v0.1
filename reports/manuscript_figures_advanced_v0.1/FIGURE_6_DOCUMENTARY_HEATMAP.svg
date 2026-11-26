@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="855" viewBox="0 0 1200 855" role="img" aria-label="Heatmap of documentary evidence by policy domain">
+<rect x="0" y="0" width="1200" height="855" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="13" rx="0" fill="#142C49"/>
+<text x="65" y="76" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#142C49">Heatmap of documentary evidence by policy domain</text>
+<text x="65" y="111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#57718B">Selected passage-level cases; no estimate of institutional coverage</text>
+<line x1="65" y1="135" x2="1135" y2="135" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="70" y="185" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#142C49">Policy domain</text>
+<text x="542" y="185" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#177E89">A · Direct</text>
+<text x="777" y="185" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#E3A448">B · Partial</text>
+<text x="1012" y="185" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142C49">C · Thematic</text>
+<text x="70" y="255" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142C49">P01  Teaching evaluation</text>
+<rect x="440" y="221" width="205" height="54" rx="9" fill="#AED1D8"/>
+<text x="542" y="255" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">5  (14.7%)</text>
+<rect x="675" y="221" width="205" height="54" rx="9" fill="#EBDBC0"/>
+<text x="777" y="255" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">6  (17.6%)</text>
+<rect x="910" y="221" width="205" height="54" rx="9" fill="#B1C0CF"/>
+<text x="1012" y="255" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">23  (67.6%)</text>
+<text x="70" y="329" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142C49">P02  Active methodologies</text>
+<rect x="440" y="295" width="205" height="54" rx="9" fill="#8ABDC5"/>
+<text x="542" y="329" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">12  (35.3%)</text>
+<rect x="675" y="295" width="205" height="54" rx="9" fill="#ECDFC9"/>
+<text x="777" y="329" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">4  (11.8%)</text>
+<rect x="910" y="295" width="205" height="54" rx="9" fill="#BBC9D6"/>
+<text x="1012" y="329" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">18  (52.9%)</text>
+<text x="70" y="403" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142C49">P03  Curriculum adjustments</text>
+<rect x="440" y="369" width="205" height="54" rx="9" fill="#A3CBD2"/>
+<text x="542" y="403" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">6  (20.7%)</text>
+<rect x="675" y="369" width="205" height="54" rx="9" fill="#ECE2D0"/>
+<text x="777" y="403" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">2  (6.9%)</text>
+<rect x="910" y="369" width="205" height="54" rx="9" fill="#ADBDCD"/>
+<text x="1012" y="403" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">21  (72.4%)</text>
+<text x="70" y="477" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142C49">P04  Digital skills and AI</text>
+<rect x="440" y="443" width="205" height="54" rx="9" fill="#9CC7CE"/>
+<text x="542" y="477" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">8  (25.0%)</text>
+<rect x="675" y="443" width="205" height="54" rx="9" fill="#EDE4D5"/>
+<text x="777" y="477" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">1  (3.1%)</text>
+<rect x="910" y="443" width="205" height="54" rx="9" fill="#AEBECD"/>
+<text x="1012" y="477" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">23  (71.9%)</text>
+<text x="70" y="551" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142C49">P05  Inclusion and diversity</text>
+<rect x="440" y="517" width="205" height="54" rx="9" fill="#A5CCD3"/>
+<text x="542" y="551" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">7  (20.0%)</text>
+<rect x="675" y="517" width="205" height="54" rx="9" fill="#EBD9BD"/>
+<text x="777" y="551" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">7  (20.0%)</text>
+<rect x="910" y="517" width="205" height="54" rx="9" fill="#B6C5D3"/>
+<text x="1012" y="551" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">21  (60.0%)</text>
+<text x="70" y="625" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142C49">P06  Faculty development</text>
+<rect x="440" y="591" width="205" height="54" rx="9" fill="#C3DDE3"/>
+<text x="542" y="625" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">1  (2.9%)</text>
+<rect x="675" y="591" width="205" height="54" rx="9" fill="#EBDBC1"/>
+<text x="777" y="625" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">6  (17.1%)</text>
+<rect x="910" y="591" width="205" height="54" rx="9" fill="#A8B9CA"/>
+<text x="1012" y="625" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142C49">28  (80.0%)</text>
+<text x="70" y="707" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#57718B">Percentages are conditional on retrieved cases within each domain.</text>
+<line x1="65" y1="750" x2="1135" y2="750" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="65" y="783" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#57718B">Six institutional domains × grades A/B/C; all cells sum to 199 cases.</text>
+<text x="65" y="815" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#57718B">UTN-PEDLAB | Reproducible public aggregate evidence</text>
+</svg>

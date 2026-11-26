@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="785" viewBox="0 0 1200 785" role="img" aria-label="Exploratory evidence: sampling and source audit">
+<rect x="0" y="0" width="1200" height="785" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="13" rx="0" fill="#142C49"/>
+<text x="65" y="76" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#142C49">Exploratory evidence: sampling and source audit</text>
+<text x="65" y="111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#57718B">381 discovery records → 150 reviewed → 28 candidates → 23 source documents</text>
+<line x1="65" y1="135" x2="1135" y2="135" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="65" y="191" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#57718B">381 → 150 denotes probability sampling, not screening exclusions.</text>
+<text x="65" y="221" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#57718B">The remaining 231 records were not all independently screened.</text>
+<rect x="65" y="280" width="246" height="191" rx="13" fill="#EEF3F8"/>
+<rect x="65" y="280" width="246" height="9" rx="4" fill="#356FA6"/>
+<text x="81" y="329" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#356FA6">DISCOVERED</text>
+<text x="81" y="397" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" text-anchor="start" fill="#142C49">381</text>
+<text x="81" y="439" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#57718B">Exploratory OpenAlex</text>
+<line x1="315" y1="369" x2="348" y2="369" stroke="#356FA6" stroke-width="3"/>
+<text x="330" y="358" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#356FA6">›</text>
+<rect x="353" y="280" width="246" height="191" rx="13" fill="#EEF3F8"/>
+<rect x="353" y="280" width="246" height="9" rx="4" fill="#177E89"/>
+<text x="369" y="329" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#177E89">SAMPLED</text>
+<text x="369" y="397" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" text-anchor="start" fill="#142C49">150</text>
+<text x="369" y="439" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#57718B">Rank-stratified sample</text>
+<line x1="603" y1="369" x2="636" y2="369" stroke="#177E89" stroke-width="3"/>
+<text x="618" y="358" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#177E89">›</text>
+<rect x="641" y="280" width="246" height="191" rx="13" fill="#EEF3F8"/>
+<rect x="641" y="280" width="246" height="9" rx="4" fill="#B28C52"/>
+<text x="657" y="329" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#B28C52">IMPACT CANDIDATES</text>
+<text x="657" y="397" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" text-anchor="start" fill="#142C49">28</text>
+<text x="657" y="439" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#57718B">Preliminary screening</text>
+<line x1="891" y1="369" x2="924" y2="369" stroke="#B28C52" stroke-width="3"/>
+<text x="906" y="358" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#B28C52">›</text>
+<rect x="929" y="280" width="246" height="191" rx="13" fill="#EEF3F8"/>
+<rect x="929" y="280" width="246" height="9" rx="4" fill="#8068A8"/>
+<text x="945" y="329" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#8068A8">PDFs AUDITED</text>
+<text x="945" y="397" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" text-anchor="start" fill="#142C49">23</text>
+<text x="945" y="439" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#57718B">Source verification</text>
+<rect x="65" y="531" width="535" height="106" rx="12" fill="#FFF5EA"/>
+<text x="84" y="566" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#142C49">5 candidate publications lack source PDFs</text>
+<text x="84" y="599" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#57718B">2 DOI/source identities require reconciliation</text>
+<rect x="619" y="531" width="515" height="106" rx="12" fill="#EAF3F7"/>
+<text x="638" y="566" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142C49">0 qualified causal effect estimates</text>
+<text x="638" y="599" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#57718B">Formal risk-of-bias review not completed</text>
+<line x1="65" y1="680" x2="1135" y2="680" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="65" y="713" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#57718B">Not a PRISMA review, exhaustive screening, or causal meta-analysis.</text>
+<text x="65" y="745" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#57718B">UTN-PEDLAB | Reproducible public aggregate evidence</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-label="Benefit-only winners vary with simulated budget">
+<rect x="0" y="0" width="1200" height="730" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="13" rx="0" fill="#142C49"/>
+<text x="65" y="76" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#142C49">Benefit-only winners vary with simulated budget</text>
+<text x="65" y="111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#57718B">Policy with highest assumed mean benefit; costs and equity excluded from selection</text>
+<line x1="65" y1="135" x2="1135" y2="135" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="65" y="174" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#57718B">Each quartile contains 256 synthetic parameter scenarios</text>
+<rect x="90" y="199" width="20" height="20" rx="3" fill="#3F77AC"/>
+<text x="119" y="216" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142C49">P1  Workshop</text>
+<rect x="352" y="199" width="20" height="20" rx="3" fill="#28A494"/>
+<text x="381" y="216" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142C49">P2  Mentoring</text>
+<rect x="614" y="199" width="20" height="20" rx="3" fill="#E2A247"/>
+<text x="643" y="216" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142C49">P3  Integrated lab</text>
+<rect x="876" y="199" width="20" height="20" rx="3" fill="#8068A8"/>
+<text x="905" y="216" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142C49">P4  Reassessed lab</text>
+<text x="75" y="298" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142C49">Budget quartile 1</text>
+<rect x="320" y="270" width="243.75" height="44" rx="2" fill="#3F77AC"/>
+<text x="441.875" y="299" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">80</text>
+<rect x="563.75" y="270" width="304.69" height="44" rx="2" fill="#28A494"/>
+<text x="716.09375" y="299" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">100</text>
+<rect x="868.44" y="270" width="225.47" height="44" rx="2" fill="#E2A247"/>
+<text x="981.171875" y="299" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">74</text>
+<rect x="1093.91" y="270" width="6.09" height="44" rx="2" fill="#8068A8"/>
+<text x="1096.953125" y="262" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#142C49">2</text>
+<text x="1125" y="298" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#57718B">256</text>
+<text x="75" y="379" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142C49">Budget quartile 2</text>
+<rect x="320" y="351" width="207.19" height="44" rx="2" fill="#3F77AC"/>
+<text x="423.59375" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">68</text>
+<rect x="527.19" y="351" width="170.62" height="44" rx="2" fill="#28A494"/>
+<text x="612.5" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">56</text>
+<rect x="697.81" y="351" width="304.69" height="44" rx="2" fill="#E2A247"/>
+<text x="850.15625" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">100</text>
+<rect x="1002.5" y="351" width="97.5" height="44" rx="2" fill="#8068A8"/>
+<text x="1051.25" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">32</text>
+<text x="1125" y="379" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#57718B">256</text>
+<text x="75" y="460" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142C49">Budget quartile 3</text>
+<rect x="320" y="432" width="146.25" height="44" rx="2" fill="#3F77AC"/>
+<text x="393.125" y="461" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">48</text>
+<rect x="466.25" y="432" width="9.14" height="44" rx="2" fill="#28A494"/>
+<text x="470.8203125" y="424" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#142C49">3</text>
+<rect x="475.39" y="432" width="289.45" height="44" rx="2" fill="#E2A247"/>
+<text x="620.1171875" y="461" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">95</text>
+<rect x="764.84" y="432" width="335.16" height="44" rx="2" fill="#8068A8"/>
+<text x="932.421875" y="461" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">110</text>
+<text x="1125" y="460" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#57718B">256</text>
+<text x="75" y="541" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142C49">Budget quartile 4</text>
+<rect x="320" y="513" width="118.83" height="44" rx="2" fill="#3F77AC"/>
+<text x="379.4140625" y="542" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">39</text>
+<rect x="438.83" y="513" width="79.22" height="44" rx="2" fill="#E2A247"/>
+<text x="478.4375" y="542" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">26</text>
+<rect x="518.05" y="513" width="581.95" height="44" rx="2" fill="#8068A8"/>
+<text x="809.0234375" y="542" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">191</text>
+<text x="1125" y="541" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#57718B">256</text>
+<text x="320" y="606" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#57718B">P2: zero benefit-only wins in budget quartile 4</text>
+<line x1="65" y1="625" x2="1135" y2="625" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="65" y="658" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#57718B">1,024 synthetic scenarios; NOT a real-world policy ranking or effect estimate.</text>
+<text x="65" y="690" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#57718B">UTN-PEDLAB | Reproducible public aggregate evidence</text>
+</svg>

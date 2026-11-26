@@ -1,0 +1,47 @@
+{
+  "status": "PUBLIC AGGREGATE MANUSCRIPT FIGURES: NONCAUSAL, SAMPLE-CONDITIONAL",
+  "input_sha256": {
+    "reports/utn_document_validation_v1.6/audit.json": "3e9a35ffd670c8782e55ddf8431da6a961d2fab004d179a47935e94142168374",
+    "reports/utn_public_alignment_v1.2/audit_e5.json": "1f083e13ab768e0405b2a8ae2dfa3fa0609b64a428fa1e1e51714f53c37d5010",
+    "reports/utn_document_validation_v2.1/audit.json": "31ee037dacc21be329265b4f268d5dc0b774923dd999b98a13598cf724fb69cd",
+    "reports/utn_entity_reconciliation_v2.2/audit.json": "98deb438777e0dc2cae3da9169009aa07526b1e82b69921fe56d2bdfe4d13340",
+    "reports/human_validation_v0.7/audit.json": "851bc3b4d3eeaba15e177cc403d997d1a09e8cfe02e2004441a0aa1ef35da8d1",
+    "reports/evidence_extraction_import_v0.9/audit.json": "2e510bdc4ebcc0a176620ecd3eb88a40448cce8ee56cd0f28fd2a6f34969adb4",
+    "reports/primary_source_verification_v1.1/audit.json": "2bb3f5099d04df39316d32a1de66771c231a3492aeb3792d777b288ef454cd5a",
+    "reports/hpc_robustness_v0.4/audit.json": "133144870a2ea9d91816c47ccc4eeb48667bf70b9c4e19d351fba7f08c50faf2",
+    "reports/decision_audit_v0.5/audit.json": "5e7d38a3353e0fdec7a5987a2f09c191db8a3bf373405e65e846373290d7ec72",
+    "reports/synthetic_pilot_v0.1/audit.json": "e92589fccab9fbf29e37a89f26475a17e9c0554a0bb44f19c20a2e75adbd756f",
+    "docs/public_alignment_v1.2/source_registry.json": "9df436a3cbc87c2adca2413e958d4f4d696ebd9974999dc3d199ca16708dfd05",
+    "reports/decision_audit_v0.5/budget_wins.csv": "f1aebd9c4566a4c8360819f3fc473f76ff55a4b563c1e8fa734387c092a231d9",
+    "reports/integrated_evidence_v0.1/TABLE_3_SYNTHETIC_PAIRED_CONTRASTS.csv": "d07e34a25601ba4d030fb91d57a08d5f3c013db7a02223ec37bfbc53a366a912",
+    "reports/integrated_evidence_v0.1/TABLE_2_SYNTHETIC_WINNERS.csv": "cb476499283c37f7866751dda414cf5f06436c79d5cf1897a04a5e6f49995c58",
+    "reports/integrated_evidence_v0.1/audit.json": "75a0db79cef749bd888db83af79c865a9ee341c95af4eb98d64ccad6873121f2"
+  },
+  "figure_and_table_sha256": {
+    "FIGURE_1_DOCUMENTARY_GRADES.svg": "59969e62128b04dad3b7d155eee7674c2285138fe4084306c6d960f19c351b20",
+    "FIGURE_2_DEDUPLICATED_ENTITIES.svg": "ad2e43aa566e2a32b7af1a18cd872dd362c25efea1c3f54204ce7f07c5050cea",
+    "FIGURE_3_SYNTHETIC_BUDGET_WINNERS.svg": "1b241cbe1c81477ed4ecef4225df683fdccef30b46efa8f531cda703f0b39936",
+    "FIGURE_4_SYNTHETIC_CONTRASTS.svg": "fe3bad66a9e0ac93ae1d0699711b94792b59ab038a1c0c7d1f8c2816daa11459",
+    "TABLE_4_GRADES_BY_POLICY_DOMAIN.csv": "f1faac42fa64588296be29a4391bbd6395f917553b39bc66eab1c47cf4ab4c0d",
+    "TABLE_5_SYNTHETIC_WINNERS_BY_BUDGET.csv": "7287a5f801e7dc4f145d6402d7f6dedc10cef829044b6cc18491da5e4a70a7bf",
+    "FIGURE_CAPTIONS.md": "5b3c5580e39448c0895a51672798975ac6120758b8dcb2c606010f7f1fa852dd"
+  },
+  "scope": {
+    "documentary_retrieval_cases": 199,
+    "selected_direct_documentary_cases": 39,
+    "deduplicated_entities_in_selected_grade_A_cases": 31,
+    "verified_complete_policy_action_indicator_triads": 0,
+    "synthetic_scenarios": 1024,
+    "simulation_policy_evaluations": 163840,
+    "empirical_effect_coefficients": 0
+  },
+  "constraints": [
+    "Bar charts depict selected documentary cases, not prevalence or recall.",
+    "Entity deduplication is limited to 39 selected A-grade cases.",
+    "Benefit-only simulated winners are not a budget-optimized or equity-optimal policy.",
+    "Simulation contrast ranges are conditional scenario percentiles, NOT confidence intervals.",
+    "No PDF pages or private source excerpts were read."
+  ],
+  "private_information_accessed": false,
+  "graphics": "Resolution-independent vector SVG, suitable for journal conversion"
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Sensitivity of simulated policy contrasts">
+<rect x="0" y="0" width="1200" height="700" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="13" rx="0" fill="#142C49"/>
+<text x="65" y="76" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#142C49">Sensitivity of simulated policy contrasts</text>
+<text x="65" y="111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#57718B">Point: scenario mean; segment: 2.5th–97.5th scenario percentiles</text>
+<line x1="65" y1="135" x2="1135" y2="135" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="65" y="178" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#57718B">Paired changes in hypothetical benefit index across 1,024 scenarios</text>
+<line x1="443.5" y1="235" x2="443.5" y2="535" stroke="#D7E2ED" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="443.5" y="570" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#57718B">-0.01</text>
+<line x1="580.5" y1="235" x2="580.5" y2="535" stroke="#57718B" stroke-width="2.3"/>
+<text x="580.5" y="570" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#57718B">0</text>
+<line x1="717.5" y1="235" x2="717.5" y2="535" stroke="#D7E2ED" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="717.5" y="570" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#57718B">+0.01</text>
+<line x1="854.5" y1="235" x2="854.5" y2="535" stroke="#D7E2ED" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="854.5" y="570" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#57718B">+0.02</text>
+<line x1="991.5" y1="235" x2="991.5" y2="535" stroke="#D7E2ED" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="991.5" y="570" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#57718B">+0.03</text>
+<text x="65" y="319" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142C49">Integrated lab – workshop</text>
+<text x="65" y="349" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#57718B">76.7% scenarios &gt; 0</text>
+<line x1="451.73" y1="325" x2="953.8" y2="325" stroke="#177E89" stroke-width="9"/>
+<line x1="451.73" y1="312" x2="451.73" y2="338" stroke="#177E89" stroke-width="3"/>
+<line x1="953.8" y1="312" x2="953.8" y2="338" stroke="#177E89" stroke-width="3"/>
+<circle cx="678.13" cy="325" r="11" fill="#142C49" stroke="#FFFFFF" stroke-width="2"/>
+<text x="65" y="459" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142C49">Integrated – reassessed</text>
+<text x="65" y="489" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#57718B">59.3% scenarios &gt; 0</text>
+<line x1="558.79" y1="465" x2="625.85" y2="465" stroke="#177E89" stroke-width="9"/>
+<line x1="558.79" y1="452" x2="558.79" y2="478" stroke="#177E89" stroke-width="3"/>
+<line x1="625.85" y1="452" x2="625.85" y2="478" stroke="#177E89" stroke-width="3"/>
+<circle cx="589.5" cy="465" r="11" fill="#142C49" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="65" y1="595" x2="1135" y2="595" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="65" y="628" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#57718B">These are NOT empirical confidence intervals or measured causal effects.</text>
+<text x="65" y="660" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#57718B">UTN-PEDLAB | Reproducible public aggregate evidence</text>
+</svg>

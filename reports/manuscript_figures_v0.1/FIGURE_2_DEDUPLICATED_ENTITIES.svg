@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="735" viewBox="0 0 1200 735" role="img" aria-label="Entity-level documentary reconciliation">
+<rect x="0" y="0" width="1200" height="735" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="13" rx="0" fill="#142C49"/>
+<text x="65" y="76" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#142C49">Entity-level documentary reconciliation</text>
+<text x="65" y="111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#57718B">Twenty-two priorities, seven reported actions and two reported metrics</text>
+<line x1="65" y1="135" x2="1135" y2="135" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="65" y="195" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#57718B">Distinct documentary entities within the 39 direct-evidence cases</text>
+<text x="65" y="245" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142C49">Policy priorities / targets</text>
+<rect x="65" y="262" width="900" height="36" rx="5" fill="#EEF3F8"/>
+<rect x="65" y="262" width="900.0" height="36" rx="5" fill="#356FA6"/>
+<text x="1010" y="291" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142C49">22</text>
+<text x="65" y="357" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142C49">Reported institutional actions</text>
+<rect x="65" y="374" width="900" height="36" rx="5" fill="#EEF3F8"/>
+<rect x="65" y="374" width="286.3636363636364" height="36" rx="5" fill="#27A397"/>
+<text x="1010" y="403" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142C49">7</text>
+<text x="65" y="469" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142C49">Reported indicators</text>
+<rect x="65" y="486" width="900" height="36" rx="5" fill="#EEF3F8"/>
+<rect x="65" y="486" width="81.81818181818181" height="36" rx="5" fill="#B28C52"/>
+<text x="1010" y="515" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142C49">2</text>
+<text x="65" y="612" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142C49">31 entities after human reconciliation of 39 selected cases</text>
+<line x1="65" y1="630" x2="1135" y2="630" stroke="#D7E2ED" stroke-width="1.5"/>
+<text x="65" y="663" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#57718B">Selected direct-evidence subset only; not a census of university practice.</text>
+<text x="65" y="695" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#57718B">UTN-PEDLAB | Reproducible public aggregate evidence</text>
+</svg>
