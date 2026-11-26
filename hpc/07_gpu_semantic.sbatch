@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=pedlab-e5-semantic
-#SBATCH --partition=gpu
+#SBATCH --partition=gpu-dev
 #SBATCH --gres=gpu:a100_2g.10gb:1
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
