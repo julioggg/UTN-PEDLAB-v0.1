@@ -71,6 +71,23 @@ def main():
         "validated_real_world_effects": False,
     }
     (dest / "audit.json").write_text(json.dumps(exported, indent=2) + "\n", encoding="utf-8")
+    # Export only an allowlisted, privacy-conscious hardware summary.
+    hardware_path = source / "hardware_probe.json"
+    if hardware_path.exists():
+        hardware = json.loads(hardware_path.read_text(encoding="utf-8"))
+        hardware_fields = (
+            "python", "slurm_cpus_per_task", "cpu_affinity_count",
+            "logical_cpus_visible", "cgroup_memory_limit_gib",
+            "packages", "torch_version", "torch_cuda_available",
+            "torch_cuda_device_count", "cuda_devices", "nvidia_smi_status",
+        )
+        safe_hardware = {
+            "warning": "Observed allocation capabilities; GPU visibility does NOT grant GPU allocation",
+            "fields": {k: hardware.get(k) for k in hardware_fields},
+        }
+        (dest / "hardware_summary.json").write_text(
+            json.dumps(safe_hardware, indent=2) + "\n", encoding="utf-8"
+        )
     (dest / "README.md").write_text(
         "# Synthetic HPC robustness v0.4\n\n"
         "All results are synthetic policy-simulation scenario aggregates, "
