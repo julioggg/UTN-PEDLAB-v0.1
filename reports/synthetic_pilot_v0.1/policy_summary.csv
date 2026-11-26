@@ -1,0 +1,6 @@
+policy,replicates,interpretation,illustrative_benefit_index_mean,illustrative_benefit_index_p025,illustrative_benefit_index_p975,cost_usd_mean,cost_usd_p025,cost_usd_p975,coverage_fraction_mean,context_coverage_gap_mean,mentor_hours_mean,curriculum_hours_mean,treated_instructors_mean,pareto_nondominated
+P0_status_quo,250,synthetic scenario distribution; not an empirical confidence interval,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+P1_general_workshop,250,synthetic scenario distribution; not an empirical confidence interval,0.0157412,0.0079535,0.0278415,22500.0,22500.0,22500.0,1.0,0.0,0.0,0.0,300.0,True
+P2_targeted_mentoring,250,synthetic scenario distribution; not an empirical confidence interval,0.0170542,0.0077523,0.0305104,22740.0,22740.0,22740.0,0.29,0.0941975,348.0,0.0,87.0,True
+P3_integrated_lab,250,synthetic scenario distribution; not an empirical confidence interval,0.0227159,0.0129756,0.0367869,29940.0,29940.0,29940.0,0.29,0.0939187,348.0,120.0,87.0,True
+P4_reassessed_lab,250,synthetic scenario distribution; not an empirical confidence interval,0.0220403,0.0113355,0.037856,29880.0,29880.0,29880.0,0.29,0.1056438,348.0,69.0,87.0,True
