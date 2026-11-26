@@ -1,0 +1,80 @@
+{
+  "status": "PRELIMINARY USER-ANNOTATED MATRICES IMPORTED; NOT INDEPENDENTLY SOURCE-VERIFIED",
+  "input_zip_sha256": "a742f316dae509225c7f97a44d7f26763fdfb8ed832c248eb6a0f28f0d4097d7",
+  "input_document_sha256": {
+    "01_IMPACTO_28_CANDIDATOS_PRIVADO.csv": "9d661f6dd475251a5c47087fac86f3fda8bda543f9c352319fe46620d6a703d6",
+    "02_CONTEXTO_62_REFERENCIAS_PRIVADO.csv": "b8d30e6ecc47dd1401d81ba098542439b7182dfd289d911846825f3e0cf808bf",
+    "03_INCIERTOS_22_REGISTROS_PRIVADO.csv": "9fa0d9ce13ec8e929b9f33df9693a5ef533076b412d4109c99dca0a5c44125a0"
+  },
+  "n_sample_original": 150,
+  "records": {
+    "impact_candidate": 28,
+    "context_candidate": 62,
+    "uncertain": 22,
+    "excluded_unchanged_from_v0.7": 38
+  },
+  "impact_extraction": {
+    "source_access_as_entered": {
+      "PDF adjunto consultado": 20,
+      "Solo resumen OpenAlex": 5,
+      "PDF adjunto; identidad DOI pendiente": 2,
+      "Resumen ejecutivo adjunto": 1
+    },
+    "primary_study_verification_claim_as_entered": {
+      "Sí": 18,
+      "Pendiente": 10
+    },
+    "risk_of_bias_judgment_as_entered": {
+      "No evaluado formalmente": 28
+    },
+    "records_with_doi": 24,
+    "records_with_reported_sample_size": 14,
+    "records_with_reported_faculty_count": 16,
+    "records_with_numeric_point_estimate_field": 1,
+    "records_with_effect_standard_error_field": 0,
+    "records_with_any_ci_lower_bound": 1,
+    "records_with_any_ci_upper_bound": 1,
+    "records_with_reported_per_teacher_cost": 0,
+    "records_with_source_reference_field_filled": 23,
+    "records_with_non_generic_page_or_table_location": 2
+  },
+  "context_extraction": {
+    "n": 62,
+    "records_with_source_url_claim": 0,
+    "records_with_context_topic": 62
+  },
+  "uncertain_extraction": {
+    "n": 22,
+    "records_with_primary_source_url": 0,
+    "no_automatic_resolution": true
+  },
+  "scientific_evidence_status": {
+    "primary_source_pdfs_in_private_package": 0,
+    "primary_full_text_verified_independently_by_import_script": 0,
+    "risk_of_bias_assessed_by_import_script": 0,
+    "effect_estimates_independently_verified_by_import_script": 0,
+    "causal_effect_estimates_qualified_for_simulator": 0,
+    "pre_post_point_estimate_is_not_controlled_causal_effect": true
+  },
+  "data_protection": {
+    "record_level_labels_in_public_report": false,
+    "doi_or_titles_in_public_report": false,
+    "article_abstracts_in_public_report": false,
+    "reviewer_notes_in_public_report": false
+  },
+  "limitations": [
+    "User annotations are not independently checked against journal PDFs",
+    "No source full-text PDF is included in this ZIP",
+    "Entries marked PDF consulted or primary verified remain unconfirmed by this import process",
+    "21 or more source-location entries may be generic rather than exact pages",
+    "No formal risk-of-bias ratings or validated causal intervention coefficients",
+    "22 uncertain publications intentionally remain undecided",
+    "Discovery was exploratory OpenAlex; this is not an exhaustive PRISMA review"
+  ],
+  "next_actions": [
+    "Check DOI/publisher and source primary PDF for each impact candidate",
+    "Prioritize quantitative comparative studies; validate effect denominators, CIs and design",
+    "Carry out appropriate formal risk-of-bias evaluation before empirical policy calibration",
+    "Keep 62 context articles and 22 uncertain cases separate from impact estimates"
+  ]
+}
