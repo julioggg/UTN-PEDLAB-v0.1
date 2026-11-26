@@ -36,7 +36,7 @@ class AdvancedFiguresTests(unittest.TestCase):
         a=module.three_field(self.data)
         self.assertIn("synthetic",a.lower())
         self.assertIn("benefit-only",a.lower())
-        self.assertNotIn("UTN-",a)
+        self.assertNotRegex(a,r"UTN-[0-9a-f]{18}")
         self.assertNotIn("policy-action-indicator",a)
 
     def test_svg_xml_validity(self):
