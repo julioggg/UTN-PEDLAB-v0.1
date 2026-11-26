@@ -204,7 +204,7 @@ def to_csv(rows,fields):
     w.writeheader()
     for row in rows:
         w.writerow({k:safe_excel_cell(row.get(k,"")) for k in fields})
-    return s.getvalue().encode("utf8-sig")
+    return s.getvalue().encode("utf-8-sig")
 
 def merge_and_controls(cfg,pieces,lookup,engine_rows,control_per_stratum=CONTROLS_PER_STRATUM):
     source_by_id={s["id"]:s for s in cfg["sources"]}
