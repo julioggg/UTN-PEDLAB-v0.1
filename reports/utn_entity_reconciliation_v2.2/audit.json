@@ -1,0 +1,47 @@
+{
+  "status": "HUMAN ADJUDICATION RECORDED FOR 39 SELECTED GRADE-A DOCUMENTARY CASES; NO COMPLETE P-A-I TRIADS AMONG SIX LINK PROPOSALS",
+  "sample_case_count": 39,
+  "human_reviewed_pair_decisions": 12,
+  "accepted_same_entity_pairs": 10,
+  "rejected_same_entity_pairs": 2,
+  "documentary_entities_within_selected_sample": 31,
+  "distinct_documentary_entities_by_role": {
+    "action": 7,
+    "indicator": 2,
+    "priority": 22
+  },
+  "human_reviewed_partial_link_proposals": 6,
+  "verified_complete_policy_action_indicator_triads": 0,
+  "human_reviewed_ocr_case_count": 23,
+  "ocr_literal_verification_recorded_yes": 2,
+  "ocr_literal_verification_recorded_no": 21,
+  "adjudication_reviewed_rows_by_form": {
+    "pairs": 12,
+    "cases": 39,
+    "links": 6,
+    "ocr": 23
+  },
+  "original_phase33_baseline_immutable_fields_matched": true,
+  "reviewed_files_sha256": {
+    "REVISAR_12_PARES_PRIVADO.csv": "8f2e1fa35cc3806acbfebd70f0c70e52d2015e64222daec96a605702ed7c33a7",
+    "REVISAR_39_CASOS_PRIVADO.csv": "997befce2b596893c9ba1a1aab900a6381f216f8b2feeca6c267e731d1b7f468",
+    "REVISAR_CANDIDATOS_PAI_PRIVADO.csv": "7ff8dba47cffdc8a46ae99837db55eee5a87f592e5bfb085c89273d350bcbe31",
+    "REVISAR_OCR_PRIVADO.csv": "d8ca7eb3988855c79f459f7242c758c9a0a0f6b59da90c014744bfb15277adf8"
+  },
+  "causal_PEDLAB_effects_measured": 0,
+  "privacy": {
+    "individual_case_ids_public": false,
+    "source_quotes_public": false,
+    "reviewer_or_adjudicator_notes_public": false,
+    "private_entity_mapping_public": false
+  },
+  "limitations": [
+    "Counts concern a selected 39-case grade-A retrieval subset, not institution-wide coverage or unique UTN actions.",
+    "Human adjudications are recorded in CSV; the script checks consistency and does not visually re-read original PDFs.",
+    "Reported action or metric does not demonstrate independently verified implementation or student learning outcomes.",
+    "Two OCR quotations are human-certified in submitted forms, not independently inspected by this software.",
+    "Six link proposals remain partial; neither explicit P-to-A nor A-to-I links are established.",
+    "Top-k retrieval plus controls does not establish full-document recall or institutional absence of an action.",
+    "2024-2025 reports cannot prove enactment of the educational model updated September 2026."
+  ]
+}
