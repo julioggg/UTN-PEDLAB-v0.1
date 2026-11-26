@@ -118,7 +118,7 @@ def extract_pdf_pages(pdf):
         proc=subprocess.run(["pdftotext","-enc","UTF-8","-layout",str(pdf),"-"],
                             capture_output=True,text=True,timeout=90)
         if proc.returncode==0 and proc.stdout.strip():
-            return [p.strip() for p in proc.stdout.split("\f") if p.strip()]
+            return [p.strip() for p in proc.stdout.rstrip("\f").split("\f")]
     try:
         import fitz
         with fitz.open(str(pdf)) as doc:
@@ -293,6 +293,7 @@ def report_aggregates(cfg, pieces, stats, queue, engine, model_meta=None,root=RO
     counts=collections.Counter(x["priority_id"] for x in queue)
     historical=sum("historical_pre_adoption" in x["temporal_interpretation"] for x in queue)
     private=root/("link_candidates_"+engine+".csv")
+    root.mkdir(parents=True,exist_ok=True)
     if queue:
         with private.open("w",encoding="utf-8-sig",newline="") as f:
             wr=csv.DictWriter(f,fieldnames=list(queue[0]))
