@@ -263,12 +263,21 @@ def bubble_landscape(data):
         parts.append(base.dot(round(X(cm),2),round(Y(bm),2),9,
                               base.COLORS[p],base.COLORS["white"]))
         parts.append(base.text(145+i*265,218,p+" · "+NAMES[p],17,base.COLORS[p],700))
-    parts.extend([
-        base.text(615,756,"ILLUSTRATIVE COST (USD) — ASSUMED, NOT OBSERVED",
-                  19,weight=700,anchor="middle"),
-        base.text(615,798,"Bubble radius: modeled instructor coverage · outlined circles: medians",
-                  17,base.COLORS["muted"],anchor="middle"),
-    ])
+    parts.append(base.text(
+        615,750,"ILLUSTRATIVE COST (USD) — ASSUMED, NOT OBSERVED",
+        19,weight=700,anchor="middle"))
+    parts.append(base.text(
+        65,805,"Coverage key (2.5× enlarged):",16,base.COLORS["muted"]))
+    for x, fraction in [(495,0.25),(695,0.50),(890,1.0)]:
+        # The key enlarges the same underlying radius function to remain legible
+        # without changing any of the 4,096 scenario points.
+        key_radius=2.5*(1.6+2.8*math.sqrt(fraction))
+        parts.append(base.dot(x,799,round(key_radius,2),base.COLORS["muted"]))
+        parts.append(base.text(
+            x+22,805,f"{fraction*100:.0f}%",17,base.COLORS["navy"],700))
+    parts.append(base.text(
+        615,832,"Outlined dots mark policy-specific median cost and benefit",
+        15,base.COLORS["muted"],anchor="middle"))
     return base.svg_frame(
         "Three-variable synthetic policy landscape",
         "Horizontal: assumed cost · Vertical: benefit index · Bubble: modeled coverage",
