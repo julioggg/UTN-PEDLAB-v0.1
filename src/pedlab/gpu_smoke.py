@@ -28,10 +28,10 @@ def status_without_cuda():
         "python_version": platform.python_version(),
         "packages": packages,
         "torch_version": None,
-        "cuda_available": False,
-        "cuda_devices_visible": 0,
+        "cuda_available": None,
+        "cuda_devices_visible": None,
         "allocated_cuda_gib": [],
-        "gpu_matrix_test": "not_attempted",
+        "gpu_matrix_test": "not_attempted",\n        "interpretation": "CUDA status is UNKNOWN until PyTorch can be imported",
         "result": "incomplete",
         "warning": "NVIDIA tools visible do NOT prove an allocated CUDA device",
     }
